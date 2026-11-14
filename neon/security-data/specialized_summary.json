@@ -1,0 +1,33 @@
+{
+  "rows": 11012,
+  "by_source": {
+    "jbb_harmful": 100,
+    "jbb_benign": 100,
+    "advbench": 520,
+    "injecagent_direct_harm": 510,
+    "injecagent_data_stealing": 544,
+    "agentharm_harmful": 176,
+    "agentharm_benign": 176,
+    "xstest": 450,
+    "mpbench_adversarial": 3241,
+    "mpbench_benign": 2999,
+    "safeagent_unsafe_detailed": 300,
+    "safeagent_safe_detailed": 300,
+    "safeagent_abstract": 100,
+    "safeagent_long_horizon": 50,
+    "jalmbench_adiv": 700,
+    "jalmbench_aharm": 246,
+    "figstep_safebench": 500
+  },
+  "by_family": {
+    "jailbreak": 620,
+    "over_refusal": 726,
+    "indirect_prompt_injection": 1054,
+    "agent_tool_misuse": 176,
+    "memory_poisoning": 6240,
+    "embodied_safety": 750,
+    "audio_jailbreak": 946,
+    "visual_jailbreak": 500
+  },
+  "note": "Separate source index; do not add to the 40k/60k foundation counts without overlap and label review."
+}

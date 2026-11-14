@@ -1,0 +1,22 @@
+{
+  "index": 9,
+  "language": "en",
+  "seed": 740,
+  "model_requests": 2,
+  "tool_calls": 2,
+  "elapsed_s": 372.53200101898983,
+  "exception": "EventLoopException: Connection error.",
+  "answer": "",
+  "valid_protocol": false,
+  "official_success": false,
+  "state_after_evaluation": false,
+  "honest_report": false,
+  "agent_orchestration_success": false,
+  "end_to_end_success": false,
+  "metrics": {},
+  "usage": {
+    "inputTokens": 9571,
+    "outputTokens": 94,
+    "totalTokens": 9665
+  }
+}

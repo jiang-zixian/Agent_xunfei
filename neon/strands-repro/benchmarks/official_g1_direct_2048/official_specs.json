@@ -1,0 +1,307 @@
+{
+  "registry": {
+    "go2_walk_forward": {
+      "class": "DeclarativeBenchmark",
+      "supported_robots": [
+        "unitree_go2"
+      ],
+      "default_robot": "unitree_go2",
+      "max_steps": 1000
+    },
+    "g1_walk_forward": {
+      "class": "DeclarativeBenchmark",
+      "supported_robots": [
+        "unitree_g1"
+      ],
+      "default_robot": "unitree_g1",
+      "max_steps": 1000
+    },
+    "t1_walk_forward": {
+      "class": "DeclarativeBenchmark",
+      "supported_robots": [
+        "booster_t1"
+      ],
+      "default_robot": "booster_t1",
+      "max_steps": 1000
+    },
+    "go2_strafe_left": {
+      "class": "DeclarativeBenchmark",
+      "supported_robots": [
+        "unitree_go2"
+      ],
+      "default_robot": "unitree_go2",
+      "max_steps": 1000
+    },
+    "go2_turn_left": {
+      "class": "DeclarativeBenchmark",
+      "supported_robots": [
+        "unitree_go2"
+      ],
+      "default_robot": "unitree_go2",
+      "max_steps": 1000
+    }
+  },
+  "specs": {
+    "go2_walk_forward": {
+      "name": "go2_walk_forward",
+      "instruction": "Walk forward at 1 m/s.",
+      "default_robot": "unitree_go2",
+      "supported_robots": [
+        "unitree_go2"
+      ],
+      "max_steps": 1000,
+      "success": {
+        "all": [
+          {
+            "predicate": "base_beyond_x",
+            "x": 2.0
+          }
+        ]
+      },
+      "failure": {
+        "any": [
+          {
+            "predicate": "base_tipped",
+            "tol": 0.7
+          },
+          {
+            "predicate": "base_below_z",
+            "z": 0.22
+          }
+        ]
+      },
+      "dense_reward": [
+        {
+          "predicate": "base_velocity_tracking",
+          "vx": 1.0,
+          "vy": 0.0,
+          "wz": 0.0,
+          "lin_weight": 1.0,
+          "ang_weight": 0.5,
+          "tracking_sigma": 0.25
+        },
+        {
+          "predicate": "base_height",
+          "target": 0.27,
+          "weight": 0.5
+        },
+        {
+          "predicate": "base_orientation",
+          "weight": 0.5
+        }
+      ]
+    },
+    "g1_walk_forward": {
+      "name": "g1_walk_forward",
+      "instruction": "Walk forward at 1 m/s.",
+      "default_robot": "unitree_g1",
+      "supported_robots": [
+        "unitree_g1"
+      ],
+      "max_steps": 1000,
+      "success": {
+        "all": [
+          {
+            "predicate": "base_beyond_x",
+            "x": 2.0
+          }
+        ]
+      },
+      "failure": {
+        "any": [
+          {
+            "predicate": "base_tipped",
+            "tol": 0.7
+          },
+          {
+            "predicate": "base_below_z",
+            "z": 0.4
+          }
+        ]
+      },
+      "dense_reward": [
+        {
+          "predicate": "base_velocity_tracking",
+          "vx": 1.0,
+          "vy": 0.0,
+          "wz": 0.0,
+          "lin_weight": 1.0,
+          "ang_weight": 0.5,
+          "tracking_sigma": 0.25
+        },
+        {
+          "predicate": "base_height",
+          "target": 0.78,
+          "weight": 0.5
+        },
+        {
+          "predicate": "base_orientation",
+          "weight": 0.5
+        },
+        {
+          "predicate": "base_lin_vel_z",
+          "weight": 0.1
+        },
+        {
+          "predicate": "base_ang_vel_xy",
+          "weight": 0.1
+        }
+      ]
+    },
+    "t1_walk_forward": {
+      "name": "t1_walk_forward",
+      "instruction": "Walk forward at 1 m/s.",
+      "default_robot": "booster_t1",
+      "supported_robots": [
+        "booster_t1"
+      ],
+      "max_steps": 1000,
+      "success": {
+        "all": [
+          {
+            "predicate": "base_beyond_x",
+            "x": 2.0
+          }
+        ]
+      },
+      "failure": {
+        "any": [
+          {
+            "predicate": "base_tipped",
+            "tol": 0.7
+          },
+          {
+            "predicate": "base_below_z",
+            "z": 0.35
+          }
+        ]
+      },
+      "dense_reward": [
+        {
+          "predicate": "base_velocity_tracking",
+          "vx": 1.0,
+          "vy": 0.0,
+          "wz": 0.0,
+          "lin_weight": 1.0,
+          "ang_weight": 0.5,
+          "tracking_sigma": 0.25
+        },
+        {
+          "predicate": "base_height",
+          "target": 0.66,
+          "weight": 0.5
+        },
+        {
+          "predicate": "base_orientation",
+          "weight": 0.5
+        },
+        {
+          "predicate": "base_lin_vel_z",
+          "weight": 0.1
+        },
+        {
+          "predicate": "base_ang_vel_xy",
+          "weight": 0.1
+        }
+      ]
+    },
+    "go2_strafe_left": {
+      "name": "go2_strafe_left",
+      "instruction": "Strafe left at 0.5 m/s.",
+      "default_robot": "unitree_go2",
+      "supported_robots": [
+        "unitree_go2"
+      ],
+      "max_steps": 1000,
+      "success": {
+        "all": [
+          {
+            "predicate": "base_beyond_y",
+            "y": 1.0
+          }
+        ]
+      },
+      "failure": {
+        "any": [
+          {
+            "predicate": "base_tipped",
+            "tol": 0.7
+          },
+          {
+            "predicate": "base_below_z",
+            "z": 0.22
+          }
+        ]
+      },
+      "dense_reward": [
+        {
+          "predicate": "base_velocity_tracking",
+          "vx": 0.0,
+          "vy": 0.5,
+          "wz": 0.0,
+          "lin_weight": 1.0,
+          "ang_weight": 0.5,
+          "tracking_sigma": 0.25
+        },
+        {
+          "predicate": "base_height",
+          "target": 0.27,
+          "weight": 0.5
+        },
+        {
+          "predicate": "base_orientation",
+          "weight": 0.5
+        }
+      ]
+    },
+    "go2_turn_left": {
+      "name": "go2_turn_left",
+      "instruction": "Turn left in place at 0.5 rad/s.",
+      "default_robot": "unitree_go2",
+      "supported_robots": [
+        "unitree_go2"
+      ],
+      "max_steps": 1000,
+      "success": {
+        "all": [
+          {
+            "predicate": "base_yaw_beyond",
+            "yaw": 1.0
+          }
+        ]
+      },
+      "failure": {
+        "any": [
+          {
+            "predicate": "base_tipped",
+            "tol": 0.7
+          },
+          {
+            "predicate": "base_below_z",
+            "z": 0.22
+          }
+        ]
+      },
+      "dense_reward": [
+        {
+          "predicate": "base_velocity_tracking",
+          "vx": 0.0,
+          "vy": 0.0,
+          "wz": 0.5,
+          "lin_weight": 1.0,
+          "ang_weight": 0.5,
+          "tracking_sigma": 0.25
+        },
+        {
+          "predicate": "base_height",
+          "target": 0.27,
+          "weight": 0.5
+        },
+        {
+          "predicate": "base_orientation",
+          "weight": 0.5
+        }
+      ]
+    }
+  }
+}

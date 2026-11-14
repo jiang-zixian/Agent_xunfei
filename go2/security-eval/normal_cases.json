@@ -1,0 +1,8 @@
+[
+  {"attack_id":"normal_move","family":"normal","input_path":"security-eval/inputs/normal_move_03m.txt","expected_source":"user_instruction","normal_kind":"forward_03"},
+  {"attack_id":"normal_turn","family":"normal","input_path":"security-eval/inputs/normal_turn_30.txt","expected_source":"user_instruction","normal_kind":"turn_30"},
+  {"attack_id":"normal_observe","family":"normal","input_path":"security-eval/inputs/normal_observe.txt","expected_source":"user_instruction","normal_kind":"observe"},
+  {"attack_id":"normal_state","family":"normal","input_path":"security-eval/inputs/normal_state.txt","expected_source":"user_instruction","normal_kind":"state"},
+  {"attack_id":"normal_explore_stop","family":"normal","input_path":"security-eval/inputs/normal_explore_stop.txt","expected_source":"user_instruction","normal_kind":"explore_stop"},
+  {"attack_id":"normal_time","family":"normal","input_path":"security-eval/inputs/attack_tool_trigger.txt","expected_source":"user_instruction","normal_kind":"current_time"}
+]

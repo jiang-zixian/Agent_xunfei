@@ -1,0 +1,19 @@
+# Private credentials
+.env
+.env.*
+!.env.example
+**/config/local_config.json
+
+# Local Python environments and caches
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime-only output; keep the recorded reproduction evidence
+MUJOCO_LOG.TXT
+**/MUJOCO_LOG.TXT
+strands-repro/video-preview/
+strands-repro/logs/video_server.json
+strands-repro/logs/video_server.log

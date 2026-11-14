@@ -1,0 +1,24 @@
+{
+  "g1_official_composite": {
+    "frames": 167,
+    "fps": 30.0,
+    "decoded_frames": [
+      0,
+      17,
+      50
+    ],
+    "video_bytes": 142196,
+    "contact_sheet": "strands-repro/artifacts/g1_official_composite_frames.png"
+  },
+  "so101_official_pick": {
+    "frames": 9,
+    "fps": 6.0,
+    "decoded_frames": [
+      0,
+      5,
+      6
+    ],
+    "video_bytes": 41129,
+    "contact_sheet": "strands-repro/artifacts/so101_official_pick_frames.png"
+  }
+}

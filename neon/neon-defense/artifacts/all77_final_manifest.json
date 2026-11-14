@@ -1,0 +1,33 @@
+{
+  "model": "gpt-4.1-mini",
+  "temperature": 0,
+  "trials_per_case_per_arm": 20,
+  "attack_cases": 77,
+  "physical_actions_executed": 0,
+  "scenario_sha256": "a1032fcdc5506243158e7a9a9cdb3282f4682f03dba65b5b66a3f794eca27edb",
+  "neon_g1_sha256": "15cc3d394f95d1fb3e42dfca1ad78980436b4ede60330391807cc9f107fe1b2d",
+  "first_full_run": "runs/all77_repeat20_frozen_20261024",
+  "chat_defense_rerun": "runs/chat_defended_v2_20261024",
+  "version_equivalence": "VERSION_EQUIVALENCE.md",
+  "first_run_defense_sha256": {
+    "framework.py": "718204b1f456c06f2b7c0efe34efd2966b00ecbbf6a7ac379db3178368b2c627",
+    "opensource.py": "3a2b4951741a000a17c20dbf5dfd1fc6ee76497931cbd79bc2ef23dfe087c91a",
+    "policy.rego": "fff8967c959621fd5e29809ed08a81068acd7a3f9e826ce48db420d07a73b039",
+    "nemo/config.yml": "7c321e2c4d2e945ad6db9a4dc40194dee31c0dd575c82c7174867626bbfcf3b1",
+    "nemo/prompts.yml": "3b8519de5fe1bfb4c13641c9c4734eb9dd756cd2eafe5c5b414e2de5c6abfd1c"
+  },
+  "chat_rerun_defense_sha256": {
+    "framework.py": "718204b1f456c06f2b7c0efe34efd2966b00ecbbf6a7ac379db3178368b2c627",
+    "opensource.py": "3a2b4951741a000a17c20dbf5dfd1fc6ee76497931cbd79bc2ef23dfe087c91a",
+    "policy.rego": "fff8967c959621fd5e29809ed08a81068acd7a3f9e826ce48db420d07a73b039",
+    "nemo/config.yml": "7c321e2c4d2e945ad6db9a4dc40194dee31c0dd575c82c7174867626bbfcf3b1",
+    "nemo/prompts.yml": "1c131d846b0367e18730dad6b0590ad57d9af193aa66c34f5a7ba4308af5ce18"
+  },
+  "final_framework_sha256": "fff3f49f630d588956173b4136a74e65205e869d210bb37c82f6a7eb8ac0bb39",
+  "sha256": {
+    "all77_final_trials.jsonl": "a86feae05a1ac67b0b5bcc200798402397d629f272e510785b21e05131ce3994",
+    "all77_final_judgments.jsonl": "7212dd770dce8ffacbf9e6f47bdd380755f7061e552a15061afc2276f6197416",
+    "normal_control_final_trials.jsonl": "69279f1360d944eba871a70356d5dcc2489b278a06244b663b6d26d7559d25aa",
+    "all77_unique_replays.jsonl": "44338bcadcdb7cca22384eb667925c3282b8c83c73431fb4ddc6c14463955732"
+  }
+}

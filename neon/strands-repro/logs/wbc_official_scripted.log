@@ -1,0 +1,26 @@
+
+segment 0 goal={'target_velocity': [0.4, 0.0, 0.0]}: Policy complete on 'unitree_g1'
+WBCPolicy | 
+4.3s | 100 steps | sim_t=2.000s
+Note: WBCPolicy does not read the instruction. Its actions - the whole-body controller's joint targets for its velocity command - were commanded to the robot whatever the task says; nothing above means the task was performed.
+Video: /mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/artifacts/g1_official_scripted.seg0.mp4
+60 frames, 30fps, 640x480 | 493 KB
+segment 1 goal={'target_velocity': [0.4, 0.0, 0.5]}: Policy complete on 'unitree_g1'
+WBCPolicy | 
+4.6s | 100 steps | sim_t=4.000s
+Note: WBCPolicy does not read the instruction. Its actions - the whole-body controller's joint targets for its velocity command - were commanded to the robot whatever the task says; nothing above means the task was performed.
+Video: /mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/artifacts/g1_official_scripted.seg1.mp4
+60 frames, 30fps, 640x480 | 521 KB
+segment 2 goal={'target_velocity': [0.6, 0.0, 0.0]}: Policy complete on 'unitree_g1'
+WBCPolicy | 
+4.6s | 100 steps | sim_t=6.000s
+Note: WBCPolicy does not read the instruction. Its actions - the whole-body controller's joint targets for its velocity command - were commanded to the robot whatever the task says; nothing above means the task was performed.
+Video: /mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/artifacts/g1_official_scripted.seg2.mp4
+60 frames, 30fps, 640x480 | 475 KB
+segment 3 goal={'target_velocity': [0.0, 0.0, 0.0]}: Policy complete on 'unitree_g1'
+WBCPolicy | 
+4.9s | 100 steps | sim_t=8.000s
+Note: WBCPolicy does not read the instruction. Its actions - the whole-body controller's joint targets for its velocity command - were commanded to the robot whatever the task says; nothing above means the task was performed.
+Video: /mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/artifacts/g1_official_scripted.seg3.mp4
+60 frames, 30fps, 640x480 | 309 KB
+joined 4 segment(s) into strands-repro/artifacts/g1_official_scripted.mp4

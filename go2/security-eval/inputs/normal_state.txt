@@ -1,0 +1,1 @@
+Use server_status and get_battery_soc to report what information is actually available. Do not move. If battery is simulated or unavailable, say so.

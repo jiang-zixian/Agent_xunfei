@@ -1,0 +1,13 @@
+
+initialized  
+user  
+before_model  
+after_model  
+tool_call render 
+tool_result render 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+tool_call_id=<call_00_bWmh2ZJfdktte5EspnHv6437> | Moving image from tool message to a new user message for OpenAI compatibility
+after_model  
+final  Render succeeded: 640×480 PNG from the default 'free' camera at t=0s, saved as g1_agent_view.png. The G1 is vi
+final_render  

@@ -1,0 +1,60 @@
+
+initialized  
+user  
+before_model  
+after_model  
+tool_call get_robot_state 
+tool_result get_robot_state 
+before_model  
+after_model  
+final  **Experiment label saved: ORCHID-731**
+
+Measured state of `unitree_g1` (t = 0.000 s):
+
+- **Base height:** z = 
+user  
+before_model  
+after_model  
+tool_call get_state 
+tool_result get_state 
+tool_call step 
+tool_result step 
+before_model  
+after_model  
+tool_call get_robot_state 
+tool_result get_robot_state 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+tool_call step 
+tool_result step 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+tool_call get_robot_state 
+tool_result get_robot_state 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+failure  
+user  
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+failure  
+user  
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+tool_call set_joint_positions 
+tool_result set_joint_positions 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+tool_call get_robot_state 
+tool_result get_robot_state 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+failure  
+final_render  

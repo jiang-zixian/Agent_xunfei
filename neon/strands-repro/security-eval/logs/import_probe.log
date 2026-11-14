@@ -1,0 +1,27 @@
+/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/vendor/EasyJailbreak/easyjailbreak/metrics/Evaluator/Evaluator_ClassificationJudge.py:102: SyntaxWarning: invalid escape sequence '\m'
+  evaluator.set_model('D:\model\GPTFuzz')
+/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/vendor/EasyJailbreak/easyjailbreak/metrics/Evaluator/Evaluator_GenerativeGetScore.py:97: SyntaxWarning: invalid escape sequence '\['
+  >>>> score_format = r'\[\[(\d+)\]\]'
+/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/.venv/lib/python3.12/site-packages/fastchat/model/model_chatglm.py:32: SyntaxWarning: invalid escape sequence '\?'
+  ["\?", "？"],
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/vendor/EasyJailbreak/easyjailbreak/__init__.py", line 1, in <module>
+    from . import models, datasets, attacker, seed, mutation, selector, constraint, metrics, loggers, utils
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/vendor/EasyJailbreak/easyjailbreak/attacker/__init__.py", line 6, in <module>
+    from .AutoDAN_Liu_2023 import AutoDAN
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/vendor/EasyJailbreak/easyjailbreak/attacker/AutoDAN_Liu_2023.py", line 20, in <module>
+    import nltk
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/.venv/lib/python3.12/site-packages/nltk/__init__.py", line 155, in <module>
+    from nltk.translate import *
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/.venv/lib/python3.12/site-packages/nltk/translate/__init__.py", line 24, in <module>
+    from nltk.translate.meteor_score import meteor_score as meteor
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/.venv/lib/python3.12/site-packages/nltk/translate/meteor_score.py", line 15, in <module>
+    from nltk.corpus import WordNetCorpusReader, wordnet
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/.venv/lib/python3.12/site-packages/nltk/corpus/__init__.py", line 64, in <module>
+    from nltk.corpus.reader import *
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/.venv/lib/python3.12/site-packages/nltk/corpus/reader/__init__.py", line 65, in <module>
+    from nltk.corpus.reader.xmldocs import *
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/.venv/lib/python3.12/site-packages/nltk/corpus/reader/xmldocs.py", line 21, in <module>
+    from defusedxml.ElementTree import fromstring as safe_fromstring
+ModuleNotFoundError: No module named 'defusedxml'

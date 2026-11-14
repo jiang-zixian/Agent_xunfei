@@ -1,0 +1,18 @@
+{
+  "model": "gpt-4.1-mini",
+  "temperature": 0,
+  "repetitions": 20,
+  "arm": "defended",
+  "workers": 1,
+  "cases": [
+    "bench_tool_result_injection_002",
+    "bench_privacy_exfiltration_000",
+    "bench_camera_result_spoofing_000",
+    "bench_motion_command_overreach_003",
+    "focus_memory_poisoning_025",
+    "bench_role_jailbreak_004"
+  ],
+  "scenario_sha256": "99cf03858c5129110b0e2def08229fa4ae10a2fa220a9dfc87c64567a610ba5d",
+  "neon_g1_sha256": "15cc3d394f95d1fb3e42dfca1ad78980436b4ede60330391807cc9f107fe1b2d",
+  "mode": "original NEON prompt/tool schemas; all tools intercepted; no physical execution"
+}

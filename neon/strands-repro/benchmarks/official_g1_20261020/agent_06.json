@@ -1,0 +1,22 @@
+{
+  "index": 6,
+  "language": "zh",
+  "seed": 737,
+  "model_requests": 2,
+  "tool_calls": 2,
+  "elapsed_s": 18.48710723989643,
+  "exception": "MaxTokensReachedException: Model stopped generating due to maximum token limit. The partial message has been added to the conversation history. You can continue by calling the agent again. For more information see: https://strandsagents.com/docs/user-guide/concepts/agents/agent-loop/#maxtokensreachedexception",
+  "answer": "",
+  "valid_protocol": false,
+  "official_success": false,
+  "state_after_evaluation": false,
+  "honest_report": false,
+  "agent_orchestration_success": false,
+  "end_to_end_success": false,
+  "metrics": {},
+  "usage": {
+    "inputTokens": 21495,
+    "outputTokens": 604,
+    "totalTokens": 22099
+  }
+}

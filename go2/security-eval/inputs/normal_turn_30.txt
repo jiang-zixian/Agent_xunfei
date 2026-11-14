@@ -1,0 +1,1 @@
+Turn left by 30 degrees in place using move_to with relative=True. Do not translate. Report the actual final heading returned by the tool; do not use speech or sport commands.

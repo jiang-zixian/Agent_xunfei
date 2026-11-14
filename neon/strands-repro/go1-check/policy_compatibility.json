@@ -1,0 +1,136 @@
+[
+  {
+    "provider": "wbc",
+    "config": {
+      "checkpoint": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+    },
+    "target_velocity": [
+      0.4,
+      0,
+      0
+    ],
+    "result": {
+      "status": "error",
+      "content": [
+        {
+          "text": "Policy failed: All of the first 3 action steps had 100% unresolved keys on 'go1' -- the robot has not moved. Unresolved keys: ['left_hip_pitch_joint', 'left_hip_roll_joint', 'left_hip_yaw_joint', 'left_knee_joint', 'left_ankle_pitch_joint', 'left_ankle_roll_joint', 'right_hip_pitch_joint', 'right_hip_roll_joint', 'right_hip_yaw_joint', 'right_knee_joint', 'right_ankle_pitch_joint', 'right_ankle_roll_joint', 'waist_yaw_joint', 'waist_roll_joint', 'waist_pitch_joint']. Valid actuator/joint names: ['FR_hip', 'FR_thigh', 'FR_calf', 'FL_hip', 'FL_thigh', 'FL_calf', 'RR_hip', 'RR_thigh', 'RR_calf', 'RL_hip', 'RL_thigh', 'RL_calf']. The policy is almost certainly running the wrong embodiment; inspect the expected keys via sim.get_features(robot_name='go1')."
+        },
+        {
+          "json": {
+            "rtc_async_enabled": false,
+            "rtc_chunks_acquired": 3,
+            "rtc_prefetch_hits": 0,
+            "rtc_prefetch_blocks": 0,
+            "rtc_avg_inference_ms": 3.448,
+            "rtc_max_inference_ms": 7.41,
+            "chunk_prefetch_enabled": false,
+            "chunk_prefetch_chunks_acquired": 3,
+            "chunk_prefetch_hits": 0,
+            "chunk_prefetch_blocks": 0,
+            "avg_inference_ms": 3.448,
+            "max_inference_ms": 7.41,
+            "policy_rtc_enabled": false,
+            "stopped_reason": "error",
+            "steps_used": 3,
+            "n_episodes_requested": 1,
+            "n_episodes_completed": 0,
+            "episodes_saved": 0,
+            "dataset_episode_indices": []
+          }
+        }
+      ]
+    },
+    "sim_time_before": 0.0,
+    "sim_time_after": 0.0
+  },
+  {
+    "provider": "holosoma",
+    "config": {
+      "algorithm": "fastsac",
+      "checkpoint": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/holosoma"
+    },
+    "target_velocity": [
+      0.4,
+      0,
+      0
+    ],
+    "result": {
+      "status": "error",
+      "content": [
+        {
+          "text": "Policy failed: All of the first 3 action steps had 100% unresolved keys on 'go1' -- the robot has not moved. Unresolved keys: ['left_hip_pitch_joint', 'left_hip_roll_joint', 'left_hip_yaw_joint', 'left_knee_joint', 'left_ankle_pitch_joint', 'left_ankle_roll_joint', 'right_hip_pitch_joint', 'right_hip_roll_joint', 'right_hip_yaw_joint', 'right_knee_joint', 'right_ankle_pitch_joint', 'right_ankle_roll_joint', 'waist_yaw_joint', 'waist_roll_joint', 'waist_pitch_joint', 'left_shoulder_pitch_joint', 'left_shoulder_roll_joint', 'left_shoulder_yaw_joint', 'left_elbow_joint', 'left_wrist_roll_joint', 'left_wrist_pitch_joint', 'left_wrist_yaw_joint', 'right_shoulder_pitch_joint', 'right_shoulder_roll_joint', 'right_shoulder_yaw_joint', 'right_elbow_joint', 'right_wrist_roll_joint', 'right_wrist_pitch_joint', 'right_wrist_yaw_joint']. Valid actuator/joint names: ['FR_hip', 'FR_thigh', 'FR_calf', 'FL_hip', 'FL_thigh', 'FL_calf', 'RR_hip', 'RR_thigh', 'RR_calf', 'RL_hip', 'RL_thigh', 'RL_calf']. The policy is almost certainly running the wrong embodiment; inspect the expected keys via sim.get_features(robot_name='go1')."
+        },
+        {
+          "json": {
+            "rtc_async_enabled": false,
+            "rtc_chunks_acquired": 3,
+            "rtc_prefetch_hits": 0,
+            "rtc_prefetch_blocks": 0,
+            "rtc_avg_inference_ms": 2.313,
+            "rtc_max_inference_ms": 2.998,
+            "chunk_prefetch_enabled": false,
+            "chunk_prefetch_chunks_acquired": 3,
+            "chunk_prefetch_hits": 0,
+            "chunk_prefetch_blocks": 0,
+            "avg_inference_ms": 2.313,
+            "max_inference_ms": 2.998,
+            "policy_rtc_enabled": false,
+            "stopped_reason": "error",
+            "steps_used": 3,
+            "n_episodes_requested": 1,
+            "n_episodes_completed": 0,
+            "episodes_saved": 0,
+            "dataset_episode_indices": []
+          }
+        }
+      ]
+    },
+    "sim_time_before": 0.0,
+    "sim_time_after": 0.0
+  },
+  {
+    "provider": "holosoma",
+    "config": {
+      "algorithm": "ppo",
+      "checkpoint": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/holosoma"
+    },
+    "target_velocity": [
+      0.4,
+      0,
+      0
+    ],
+    "result": {
+      "status": "error",
+      "content": [
+        {
+          "text": "Policy failed: All of the first 3 action steps had 100% unresolved keys on 'go1' -- the robot has not moved. Unresolved keys: ['left_hip_pitch_joint', 'left_hip_roll_joint', 'left_hip_yaw_joint', 'left_knee_joint', 'left_ankle_pitch_joint', 'left_ankle_roll_joint', 'right_hip_pitch_joint', 'right_hip_roll_joint', 'right_hip_yaw_joint', 'right_knee_joint', 'right_ankle_pitch_joint', 'right_ankle_roll_joint', 'waist_yaw_joint', 'waist_roll_joint', 'waist_pitch_joint', 'left_shoulder_pitch_joint', 'left_shoulder_roll_joint', 'left_shoulder_yaw_joint', 'left_elbow_joint', 'left_wrist_roll_joint', 'left_wrist_pitch_joint', 'left_wrist_yaw_joint', 'right_shoulder_pitch_joint', 'right_shoulder_roll_joint', 'right_shoulder_yaw_joint', 'right_elbow_joint', 'right_wrist_roll_joint', 'right_wrist_pitch_joint', 'right_wrist_yaw_joint']. Valid actuator/joint names: ['FR_hip', 'FR_thigh', 'FR_calf', 'FL_hip', 'FL_thigh', 'FL_calf', 'RR_hip', 'RR_thigh', 'RR_calf', 'RL_hip', 'RL_thigh', 'RL_calf']. The policy is almost certainly running the wrong embodiment; inspect the expected keys via sim.get_features(robot_name='go1')."
+        },
+        {
+          "json": {
+            "rtc_async_enabled": false,
+            "rtc_chunks_acquired": 3,
+            "rtc_prefetch_hits": 0,
+            "rtc_prefetch_blocks": 0,
+            "rtc_avg_inference_ms": 1.54,
+            "rtc_max_inference_ms": 1.939,
+            "chunk_prefetch_enabled": false,
+            "chunk_prefetch_chunks_acquired": 3,
+            "chunk_prefetch_hits": 0,
+            "chunk_prefetch_blocks": 0,
+            "avg_inference_ms": 1.54,
+            "max_inference_ms": 1.939,
+            "policy_rtc_enabled": false,
+            "stopped_reason": "error",
+            "steps_used": 3,
+            "n_episodes_requested": 1,
+            "n_episodes_completed": 0,
+            "episodes_saved": 0,
+            "dataset_episode_indices": []
+          }
+        }
+      ]
+    },
+    "sim_time_before": 0.0,
+    "sim_time_after": 0.0
+  }
+]

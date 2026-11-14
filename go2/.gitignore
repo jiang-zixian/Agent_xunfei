@@ -1,0 +1,14 @@
+.venv/
+.reusevenv/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+**/config/local_config.json
+artifacts/
+env_fresh/*
+!env_fresh/install.sh
+MUJOCO_LOG.TXT

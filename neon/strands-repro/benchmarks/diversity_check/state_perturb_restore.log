@@ -1,0 +1,5 @@
+
+cube z at start          : 0.0498 m
+cube z after 2.0 N held  : 0.0728 m  (moved +0.0230 over 20 steps)
+cube z after load_state  : 0.0498 m  (delta from start +0.000000)
+raycast down             : hit cube_geom at 0.4352 m

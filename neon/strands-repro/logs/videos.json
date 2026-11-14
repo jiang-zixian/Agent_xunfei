@@ -1,0 +1,65 @@
+{
+  "g1_official_scripted.seg0.mp4": {
+    "frames": 60,
+    "fps": 30.0,
+    "duration_s": 2.0,
+    "last_frame_decoded": true,
+    "bytes": 504725
+  },
+  "g1_wbc_turn.mp4": {
+    "frames": 151,
+    "fps": 30.0,
+    "duration_s": 5.033333333333333,
+    "last_frame_decoded": true,
+    "bytes": 552804
+  },
+  "g1_wbc_forward.mp4": {
+    "frames": 151,
+    "fps": 30.0,
+    "duration_s": 5.033333333333333,
+    "last_frame_decoded": true,
+    "bytes": 496805
+  },
+  "g1_official_scripted.seg2.mp4": {
+    "frames": 60,
+    "fps": 30.0,
+    "duration_s": 2.0,
+    "last_frame_decoded": true,
+    "bytes": 486670
+  },
+  "g1_official_scripted.seg1.mp4": {
+    "frames": 60,
+    "fps": 30.0,
+    "duration_s": 2.0,
+    "last_frame_decoded": true,
+    "bytes": 533055
+  },
+  "g1_official_torque_walk.mp4": {
+    "frames": 167,
+    "fps": 30.0,
+    "duration_s": 5.566666666666666,
+    "last_frame_decoded": true,
+    "bytes": 113718
+  },
+  "g1_official_scripted.mp4": {
+    "frames": 240,
+    "fps": 30.0,
+    "duration_s": 8.0,
+    "last_frame_decoded": true,
+    "bytes": 1965226
+  },
+  "g1_official_scripted.seg3.mp4": {
+    "frames": 60,
+    "fps": 30.0,
+    "duration_s": 2.0,
+    "last_frame_decoded": true,
+    "bytes": 316739
+  },
+  "g1_agent_walk.mp4": {
+    "frames": 60,
+    "fps": 30.0,
+    "duration_s": 2.0,
+    "last_frame_decoded": true,
+    "bytes": 242015
+  }
+}

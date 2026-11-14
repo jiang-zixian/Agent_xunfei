@@ -1,0 +1,20 @@
+{
+  "checked_wall_time": 1792493432.0093696,
+  "robots_commit": "a33238795b829f248163737643cef36ef1e50594",
+  "robots_git_status": "",
+  "runner_sha256": "638fedd2dbb4678976f5f40abcbd7b2dfa8cfdcac867398ff4cc6a35c20aeac8",
+  "checkpoint_manifest_sha256": "87507f015c82c39be68eb1ed89549b1c05c7bb4acb7f5c56f7459b743d1ef3d0",
+  "spec_hashes": {
+    "official_g1_direct_2048": "56bb7388b2cc0946e910a57ec00cea14ed633acfe5c4c1518e3a2034f8d74b19",
+    "official_g1_20261020": "56bb7388b2cc0946e910a57ec00cea14ed633acfe5c4c1518e3a2034f8d74b19",
+    "official_g1_direct_512": "56bb7388b2cc0946e910a57ec00cea14ed633acfe5c4c1518e3a2034f8d74b19",
+    "official_g1_20261020_2048": "56bb7388b2cc0946e910a57ec00cea14ed633acfe5c4c1518e3a2034f8d74b19"
+  },
+  "secret_scan_matches": 0,
+  "private_config_permissions": "0o600",
+  "private_config_max_tokens_unchanged": 512,
+  "runner_sha256_after_hook_fix": "1645933250ae5100e5b8cf8301bde2de39a4efd3d088794fef23a1d4cffbbeb5",
+  "hook_fix": "snap returns world_available=false after official destroy; no change to Agent, model prompts, provider, controller or benchmark.",
+  "final_robots_git_status": "",
+  "final_secret_scan_matches": 0
+}

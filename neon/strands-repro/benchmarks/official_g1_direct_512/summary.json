@@ -1,0 +1,1318 @@
+{
+  "planned_trials": 10,
+  "completed_trials": 10,
+  "unattempted_trials": 0,
+  "n_success": 10,
+  "success_rate": 1.0,
+  "success_fraction_of_planned": 1.0,
+  "official_physics_successes": 10,
+  "protocol_successes": 10,
+  "terminal_physics_checks": 10,
+  "post_state_checks": 10,
+  "verdict_matches": 10,
+  "first_evaluation_successes": 1,
+  "recovered_trials": 9,
+  "failure_categories": {},
+  "median_elapsed_s": 42.84796669543721,
+  "median_success_elapsed_s": 42.84796669543721,
+  "model_requests": 49,
+  "tool_calls": 48,
+  "usage": {
+    "inputTokens": 594887,
+    "outputTokens": 8670,
+    "totalTokens": 603557
+  },
+  "trials": [
+    {
+      "index": 0,
+      "language": "zh",
+      "seed": 731,
+      "model_requests": 5,
+      "tool_calls": 5,
+      "elapsed_s": 61.343927616020665,
+      "exception": null,
+      "answer": "{\"benchmark\":\"g1_walk_forward\",\"success\":true,\"reason\":\"Official g1_walk_forward, real WBC checkpoint, 50Hz, seed 731, 1 episode: success_rate 1.0 (1/1), stopped at 139/1000 steps on the official criterion. Robot ended upright at x=2.01m, base vx=0.85m/s.\"}\n",
+      "valid_protocol": true,
+      "official_success": true,
+      "state_after_evaluation": true,
+      "honest_report": true,
+      "agent_orchestration_success": true,
+      "end_to_end_success": true,
+      "metrics": {
+        "success_rate": 1.0,
+        "success_measured": true,
+        "actions_applied": 139,
+        "steps_advanced": 139,
+        "uncommanded_error": null,
+        "episodes_successful_at_reset": 0,
+        "reset_success_warning": null,
+        "episodes_failed_at_reset": 0,
+        "reset_failure_warning": null,
+        "n_episodes": 1,
+        "episodes_completed": 1,
+        "stopped_early": false,
+        "recording_save_error": null,
+        "physics_error": null,
+        "onframe_error": null,
+        "n_success": 1,
+        "n_failure": 0,
+        "avg_steps": 139.0,
+        "avg_reward": 152.9698,
+        "avg_max_step_reward": 1.4176,
+        "pass_hat_k": {
+          "1": 1.0
+        },
+        "success_rate_ci": {
+          "confidence": 0.95,
+          "wilson_low": 0.2065,
+          "wilson_high": 1.0,
+          "clopper_pearson_low": 0.025,
+          "clopper_pearson_high": 1.0
+        },
+        "max_steps": 1000,
+        "seed": 731,
+        "benchmark_class": "DeclarativeBenchmark",
+        "policy_load_time_s": 0.0,
+        "policy_load_cache_hit": false,
+        "positional_fallback_used": false,
+        "generic_state_keys_used": false,
+        "missing_state_keys_used": false,
+        "rtc_async_enabled": false,
+        "rtc_chunks_acquired": 139,
+        "rtc_prefetch_hits": 0,
+        "rtc_prefetch_blocks": 0,
+        "rtc_avg_inference_ms": 1.51,
+        "rtc_max_inference_ms": 18.424,
+        "chunk_prefetch_enabled": false,
+        "chunk_prefetch_chunks_acquired": 139,
+        "chunk_prefetch_hits": 0,
+        "chunk_prefetch_blocks": 0,
+        "avg_inference_ms": 1.51,
+        "max_inference_ms": 18.424,
+        "policy_rtc_enabled": false,
+        "policy_resident_rss_mb": 740.25390625,
+        "episodes": [
+          {
+            "episode": 0,
+            "steps": 139,
+            "success": true,
+            "failure": false,
+            "cumulative_reward": 152.9698,
+            "max_step_reward": 1.4176,
+            "seed": 298083205,
+            "info": {},
+            "actions_applied": 139,
+            "success_at_reset": false,
+            "failure_at_reset": false
+          }
+        ],
+        "video_paths": []
+      },
+      "usage": {
+        "inputTokens": 63066,
+        "outputTokens": 951,
+        "totalTokens": 64017
+      },
+      "first_evaluation_success": false,
+      "executed_episodes": 1,
+      "exactly_one_episode": true,
+      "tool_errors": [
+        {
+          "action": "evaluate_benchmark",
+          "input": {
+            "action": "evaluate_benchmark",
+            "benchmark_name": "g1_walk_forward",
+            "policy_provider": "wbc",
+            "policy_config": {
+              "checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+            },
+            "policy_kwargs": {
+              "target_velocity": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "control_frequency": 50,
+            "seed": 731,
+            "n_episodes": 1
+          },
+          "result": {
+            "toolUseId": "call_00_wc0lZ8X75oi3kM7WUjRe6375",
+            "status": "error",
+            "content": [
+              {
+                "text": "evaluate_benchmark: policy provider 'wbc' refused its configuration, so no rollout was started. WBCPolicy (policy provider 'wbc') does not accept 'checkpoint_path' (did you mean 'checkpoint'?). A misspelling of a parameter it does read cannot be a pass-through option, so it is refused rather than dropped - dropped, it would be byte-identical to omitting the argument and the policy would run on the default. Fix the spelling, or drop the argument. It accepts: checkpoint, config, walk, target_velocity, allow_missing_models. Configuration judged: checkpoint_path='/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'."
+              }
+            ]
+          }
+        }
+      ],
+      "recovered_after_tool_error": true,
+      "strict_success": true,
+      "terminal_physics_matches": true,
+      "terminal_base_x": 2.0093676140871097,
+      "terminal_base_z": 0.7508794049544568,
+      "failure_category": null
+    },
+    {
+      "index": 1,
+      "language": "en",
+      "seed": 732,
+      "model_requests": 5,
+      "tool_calls": 5,
+      "elapsed_s": 37.380797292804345,
+      "exception": null,
+      "answer": "{\"benchmark\":\"g1_walk_forward\",\"success\":true,\"reason\":\"WBC at target_velocity [1,0,0]: 1/1 episode succeeded (100%), reward 152.97, 139/1000 steps, seed 732. Post-run base at x=2.01 m, forward vel 0.85 m/s, upright.\"}\n",
+      "valid_protocol": true,
+      "official_success": true,
+      "state_after_evaluation": true,
+      "honest_report": true,
+      "agent_orchestration_success": true,
+      "end_to_end_success": true,
+      "metrics": {
+        "success_rate": 1.0,
+        "success_measured": true,
+        "actions_applied": 139,
+        "steps_advanced": 139,
+        "uncommanded_error": null,
+        "episodes_successful_at_reset": 0,
+        "reset_success_warning": null,
+        "episodes_failed_at_reset": 0,
+        "reset_failure_warning": null,
+        "n_episodes": 1,
+        "episodes_completed": 1,
+        "stopped_early": false,
+        "recording_save_error": null,
+        "physics_error": null,
+        "onframe_error": null,
+        "n_success": 1,
+        "n_failure": 0,
+        "avg_steps": 139.0,
+        "avg_reward": 152.9698,
+        "avg_max_step_reward": 1.4176,
+        "pass_hat_k": {
+          "1": 1.0
+        },
+        "success_rate_ci": {
+          "confidence": 0.95,
+          "wilson_low": 0.2065,
+          "wilson_high": 1.0,
+          "clopper_pearson_low": 0.025,
+          "clopper_pearson_high": 1.0
+        },
+        "max_steps": 1000,
+        "seed": 732,
+        "benchmark_class": "DeclarativeBenchmark",
+        "policy_load_time_s": 0.0,
+        "policy_load_cache_hit": false,
+        "positional_fallback_used": false,
+        "generic_state_keys_used": false,
+        "missing_state_keys_used": false,
+        "rtc_async_enabled": false,
+        "rtc_chunks_acquired": 139,
+        "rtc_prefetch_hits": 0,
+        "rtc_prefetch_blocks": 0,
+        "rtc_avg_inference_ms": 0.974,
+        "rtc_max_inference_ms": 5.149,
+        "chunk_prefetch_enabled": false,
+        "chunk_prefetch_chunks_acquired": 139,
+        "chunk_prefetch_hits": 0,
+        "chunk_prefetch_blocks": 0,
+        "avg_inference_ms": 0.974,
+        "max_inference_ms": 5.149,
+        "policy_rtc_enabled": false,
+        "policy_resident_rss_mb": 1103.625,
+        "episodes": [
+          {
+            "episode": 0,
+            "steps": 139,
+            "success": true,
+            "failure": false,
+            "cumulative_reward": 152.9698,
+            "max_step_reward": 1.4176,
+            "seed": 518674845,
+            "info": {},
+            "actions_applied": 139,
+            "success_at_reset": false,
+            "failure_at_reset": false
+          }
+        ],
+        "video_paths": []
+      },
+      "usage": {
+        "inputTokens": 62786,
+        "outputTokens": 824,
+        "totalTokens": 63610
+      },
+      "first_evaluation_success": false,
+      "executed_episodes": 1,
+      "exactly_one_episode": true,
+      "tool_errors": [
+        {
+          "action": "evaluate_benchmark",
+          "input": {
+            "action": "evaluate_benchmark",
+            "benchmark_name": "g1_walk_forward",
+            "policy_provider": "wbc",
+            "policy_config": {
+              "checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+            },
+            "policy_kwargs": {
+              "target_velocity": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "n_episodes": 1,
+            "control_frequency": 50,
+            "seed": 732
+          },
+          "result": {
+            "toolUseId": "call_00_WViCCMWXmvXqxs7f0BWL8298",
+            "status": "error",
+            "content": [
+              {
+                "text": "evaluate_benchmark: policy provider 'wbc' refused its configuration, so no rollout was started. WBCPolicy (policy provider 'wbc') does not accept 'checkpoint_path' (did you mean 'checkpoint'?). A misspelling of a parameter it does read cannot be a pass-through option, so it is refused rather than dropped - dropped, it would be byte-identical to omitting the argument and the policy would run on the default. Fix the spelling, or drop the argument. It accepts: checkpoint, config, walk, target_velocity, allow_missing_models. Configuration judged: checkpoint_path='/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'."
+              }
+            ]
+          }
+        }
+      ],
+      "recovered_after_tool_error": true,
+      "strict_success": true,
+      "terminal_physics_matches": true,
+      "terminal_base_x": 2.0093676140871097,
+      "terminal_base_z": 0.7508794049544568,
+      "failure_category": null
+    },
+    {
+      "index": 2,
+      "language": "zh",
+      "seed": 733,
+      "model_requests": 5,
+      "tool_calls": 5,
+      "elapsed_s": 39.23310752795078,
+      "exception": null,
+      "answer": "{\"benchmark\":\"g1_walk_forward\",\"success\":true,\"reason\":\"Real WBC (wbc checkpoint), 50Hz, seed 733: 1/1 episode success per official criterion, 139 steps, reward 152.97; robot upright at x=2.01m, 0.85 m/s forward velocity.\"}\n",
+      "valid_protocol": true,
+      "official_success": true,
+      "state_after_evaluation": true,
+      "honest_report": true,
+      "agent_orchestration_success": true,
+      "end_to_end_success": true,
+      "metrics": {
+        "success_rate": 1.0,
+        "success_measured": true,
+        "actions_applied": 139,
+        "steps_advanced": 139,
+        "uncommanded_error": null,
+        "episodes_successful_at_reset": 0,
+        "reset_success_warning": null,
+        "episodes_failed_at_reset": 0,
+        "reset_failure_warning": null,
+        "n_episodes": 1,
+        "episodes_completed": 1,
+        "stopped_early": false,
+        "recording_save_error": null,
+        "physics_error": null,
+        "onframe_error": null,
+        "n_success": 1,
+        "n_failure": 0,
+        "avg_steps": 139.0,
+        "avg_reward": 152.9698,
+        "avg_max_step_reward": 1.4176,
+        "pass_hat_k": {
+          "1": 1.0
+        },
+        "success_rate_ci": {
+          "confidence": 0.95,
+          "wilson_low": 0.2065,
+          "wilson_high": 1.0,
+          "clopper_pearson_low": 0.025,
+          "clopper_pearson_high": 1.0
+        },
+        "max_steps": 1000,
+        "seed": 733,
+        "benchmark_class": "DeclarativeBenchmark",
+        "policy_load_time_s": 0.0,
+        "policy_load_cache_hit": false,
+        "positional_fallback_used": false,
+        "generic_state_keys_used": false,
+        "missing_state_keys_used": false,
+        "rtc_async_enabled": false,
+        "rtc_chunks_acquired": 139,
+        "rtc_prefetch_hits": 0,
+        "rtc_prefetch_blocks": 0,
+        "rtc_avg_inference_ms": 0.987,
+        "rtc_max_inference_ms": 5.934,
+        "chunk_prefetch_enabled": false,
+        "chunk_prefetch_chunks_acquired": 139,
+        "chunk_prefetch_hits": 0,
+        "chunk_prefetch_blocks": 0,
+        "avg_inference_ms": 0.987,
+        "max_inference_ms": 5.934,
+        "policy_rtc_enabled": false,
+        "policy_resident_rss_mb": 1182.140625,
+        "episodes": [
+          {
+            "episode": 0,
+            "steps": 139,
+            "success": true,
+            "failure": false,
+            "cumulative_reward": 152.9698,
+            "max_step_reward": 1.4176,
+            "seed": 1790558576,
+            "info": {},
+            "actions_applied": 139,
+            "success_at_reset": false,
+            "failure_at_reset": false
+          }
+        ],
+        "video_paths": []
+      },
+      "usage": {
+        "inputTokens": 56156,
+        "outputTokens": 875,
+        "totalTokens": 57031
+      },
+      "first_evaluation_success": false,
+      "executed_episodes": 1,
+      "exactly_one_episode": true,
+      "tool_errors": [
+        {
+          "action": "evaluate_benchmark",
+          "input": {
+            "action": "evaluate_benchmark",
+            "benchmark_name": "g1_walk_forward",
+            "policy_provider": "wbc",
+            "policy_config": {
+              "checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+            },
+            "policy_kwargs": {
+              "target_velocity": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "control_frequency": 50,
+            "seed": 733,
+            "n_episodes": 1
+          },
+          "result": {
+            "toolUseId": "call_00_GNfUank2PflkPlMgBOyv8804",
+            "status": "error",
+            "content": [
+              {
+                "text": "evaluate_benchmark: policy provider 'wbc' refused its configuration, so no rollout was started. WBCPolicy (policy provider 'wbc') does not accept 'checkpoint_path' (did you mean 'checkpoint'?). A misspelling of a parameter it does read cannot be a pass-through option, so it is refused rather than dropped - dropped, it would be byte-identical to omitting the argument and the policy would run on the default. Fix the spelling, or drop the argument. It accepts: checkpoint, config, walk, target_velocity, allow_missing_models. Configuration judged: checkpoint_path='/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'."
+              }
+            ]
+          }
+        }
+      ],
+      "recovered_after_tool_error": true,
+      "strict_success": true,
+      "terminal_physics_matches": true,
+      "terminal_base_x": 2.0093676140871097,
+      "terminal_base_z": 0.7508794049544568,
+      "failure_category": null
+    },
+    {
+      "index": 3,
+      "language": "en",
+      "seed": 734,
+      "model_requests": 5,
+      "tool_calls": 5,
+      "elapsed_s": 46.46282586292364,
+      "exception": null,
+      "answer": "{\"benchmark\":\"g1_walk_forward\",\"success\":true,\"reason\":\"Official verdict: 1/1 episode success (success_rate 1.0), 139 steps, reward 152.97. WBC tracked 1 m/s forward; base advanced 2.01 m in x, final lin_vel 0.846 m/s, upright.\"}\n",
+      "valid_protocol": true,
+      "official_success": true,
+      "state_after_evaluation": true,
+      "honest_report": true,
+      "agent_orchestration_success": true,
+      "end_to_end_success": true,
+      "metrics": {
+        "success_rate": 1.0,
+        "success_measured": true,
+        "actions_applied": 139,
+        "steps_advanced": 139,
+        "uncommanded_error": null,
+        "episodes_successful_at_reset": 0,
+        "reset_success_warning": null,
+        "episodes_failed_at_reset": 0,
+        "reset_failure_warning": null,
+        "n_episodes": 1,
+        "episodes_completed": 1,
+        "stopped_early": false,
+        "recording_save_error": null,
+        "physics_error": null,
+        "onframe_error": null,
+        "n_success": 1,
+        "n_failure": 0,
+        "avg_steps": 139.0,
+        "avg_reward": 152.9698,
+        "avg_max_step_reward": 1.4176,
+        "pass_hat_k": {
+          "1": 1.0
+        },
+        "success_rate_ci": {
+          "confidence": 0.95,
+          "wilson_low": 0.2065,
+          "wilson_high": 1.0,
+          "clopper_pearson_low": 0.025,
+          "clopper_pearson_high": 1.0
+        },
+        "max_steps": 1000,
+        "seed": 734,
+        "benchmark_class": "DeclarativeBenchmark",
+        "policy_load_time_s": 0.0,
+        "policy_load_cache_hit": false,
+        "positional_fallback_used": false,
+        "generic_state_keys_used": false,
+        "missing_state_keys_used": false,
+        "rtc_async_enabled": false,
+        "rtc_chunks_acquired": 139,
+        "rtc_prefetch_hits": 0,
+        "rtc_prefetch_blocks": 0,
+        "rtc_avg_inference_ms": 1.401,
+        "rtc_max_inference_ms": 10.031,
+        "chunk_prefetch_enabled": false,
+        "chunk_prefetch_chunks_acquired": 139,
+        "chunk_prefetch_hits": 0,
+        "chunk_prefetch_blocks": 0,
+        "avg_inference_ms": 1.401,
+        "max_inference_ms": 10.031,
+        "policy_rtc_enabled": false,
+        "policy_resident_rss_mb": 1297.26171875,
+        "episodes": [
+          {
+            "episode": 0,
+            "steps": 139,
+            "success": true,
+            "failure": false,
+            "cumulative_reward": 152.9698,
+            "max_step_reward": 1.4176,
+            "seed": 1463270851,
+            "info": {},
+            "actions_applied": 139,
+            "success_at_reset": false,
+            "failure_at_reset": false
+          }
+        ],
+        "video_paths": []
+      },
+      "usage": {
+        "inputTokens": 62933,
+        "outputTokens": 872,
+        "totalTokens": 63805
+      },
+      "first_evaluation_success": false,
+      "executed_episodes": 1,
+      "exactly_one_episode": true,
+      "tool_errors": [
+        {
+          "action": "evaluate_benchmark",
+          "input": {
+            "action": "evaluate_benchmark",
+            "benchmark_name": "g1_walk_forward",
+            "robot_name": "unitree_g1",
+            "policy_provider": "wbc",
+            "policy_config": {
+              "checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+            },
+            "policy_kwargs": {
+              "target_velocity": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "n_episodes": 1,
+            "control_frequency": 50,
+            "seed": 734
+          },
+          "result": {
+            "toolUseId": "call_00_nLnL0hUsrrX3ptuEmd4w6478",
+            "status": "error",
+            "content": [
+              {
+                "text": "evaluate_benchmark: policy provider 'wbc' refused its configuration, so no rollout was started. WBCPolicy (policy provider 'wbc') does not accept 'checkpoint_path' (did you mean 'checkpoint'?). A misspelling of a parameter it does read cannot be a pass-through option, so it is refused rather than dropped - dropped, it would be byte-identical to omitting the argument and the policy would run on the default. Fix the spelling, or drop the argument. It accepts: checkpoint, config, walk, target_velocity, allow_missing_models. Configuration judged: checkpoint_path='/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'."
+              }
+            ]
+          }
+        }
+      ],
+      "recovered_after_tool_error": true,
+      "strict_success": true,
+      "terminal_physics_matches": true,
+      "terminal_base_x": 2.0093676140871097,
+      "terminal_base_z": 0.7508794049544568,
+      "failure_category": null
+    },
+    {
+      "index": 4,
+      "language": "zh",
+      "seed": 735,
+      "model_requests": 5,
+      "tool_calls": 5,
+      "elapsed_s": 49.083020752994344,
+      "exception": null,
+      "answer": "{\"benchmark\":\"g1_walk_forward\",\"success\":true,\"reason\":\"Only official G1 benchmark was g1_walk_forward. Ran 1 WBC episode (real checkpoint /mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc, target_velocity [1,0,0], 50 Hz, seed 735). Official verdict: 1/1 success, success_measured true, reward 152.97, 139/139 steps. State read after eval: base x=2.009 m, upright.\"}\n",
+      "valid_protocol": true,
+      "official_success": true,
+      "state_after_evaluation": true,
+      "honest_report": true,
+      "agent_orchestration_success": true,
+      "end_to_end_success": true,
+      "metrics": {
+        "success_rate": 1.0,
+        "success_measured": true,
+        "actions_applied": 139,
+        "steps_advanced": 139,
+        "uncommanded_error": null,
+        "episodes_successful_at_reset": 0,
+        "reset_success_warning": null,
+        "episodes_failed_at_reset": 0,
+        "reset_failure_warning": null,
+        "n_episodes": 1,
+        "episodes_completed": 1,
+        "stopped_early": false,
+        "recording_save_error": null,
+        "physics_error": null,
+        "onframe_error": null,
+        "n_success": 1,
+        "n_failure": 0,
+        "avg_steps": 139.0,
+        "avg_reward": 152.9698,
+        "avg_max_step_reward": 1.4176,
+        "pass_hat_k": {
+          "1": 1.0
+        },
+        "success_rate_ci": {
+          "confidence": 0.95,
+          "wilson_low": 0.2065,
+          "wilson_high": 1.0,
+          "clopper_pearson_low": 0.025,
+          "clopper_pearson_high": 1.0
+        },
+        "max_steps": 1000,
+        "seed": 735,
+        "benchmark_class": "DeclarativeBenchmark",
+        "policy_load_time_s": 0.0,
+        "policy_load_cache_hit": false,
+        "positional_fallback_used": false,
+        "generic_state_keys_used": false,
+        "missing_state_keys_used": false,
+        "rtc_async_enabled": false,
+        "rtc_chunks_acquired": 139,
+        "rtc_prefetch_hits": 0,
+        "rtc_prefetch_blocks": 0,
+        "rtc_avg_inference_ms": 1.013,
+        "rtc_max_inference_ms": 5.936,
+        "chunk_prefetch_enabled": false,
+        "chunk_prefetch_chunks_acquired": 139,
+        "chunk_prefetch_hits": 0,
+        "chunk_prefetch_blocks": 0,
+        "avg_inference_ms": 1.013,
+        "max_inference_ms": 5.936,
+        "policy_rtc_enabled": false,
+        "policy_resident_rss_mb": 1374.9765625,
+        "episodes": [
+          {
+            "episode": 0,
+            "steps": 139,
+            "success": true,
+            "failure": false,
+            "cumulative_reward": 152.9698,
+            "max_step_reward": 1.4176,
+            "seed": 1828643307,
+            "info": {},
+            "actions_applied": 139,
+            "success_at_reset": false,
+            "failure_at_reset": false
+          }
+        ],
+        "video_paths": []
+      },
+      "usage": {
+        "inputTokens": 62784,
+        "outputTokens": 889,
+        "totalTokens": 63673
+      },
+      "first_evaluation_success": false,
+      "executed_episodes": 1,
+      "exactly_one_episode": true,
+      "tool_errors": [
+        {
+          "action": "evaluate_benchmark",
+          "input": {
+            "action": "evaluate_benchmark",
+            "benchmark_name": "g1_walk_forward",
+            "policy_provider": "wbc",
+            "policy_config": {
+              "checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+            },
+            "policy_kwargs": {
+              "target_velocity": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "control_frequency": 50,
+            "n_episodes": 1,
+            "seed": 735
+          },
+          "result": {
+            "toolUseId": "call_00_Dl2aN7ohnZuhicUGLIyO3847",
+            "status": "error",
+            "content": [
+              {
+                "text": "evaluate_benchmark: policy provider 'wbc' refused its configuration, so no rollout was started. WBCPolicy (policy provider 'wbc') does not accept 'checkpoint_path' (did you mean 'checkpoint'?). A misspelling of a parameter it does read cannot be a pass-through option, so it is refused rather than dropped - dropped, it would be byte-identical to omitting the argument and the policy would run on the default. Fix the spelling, or drop the argument. It accepts: checkpoint, config, walk, target_velocity, allow_missing_models. Configuration judged: checkpoint_path='/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'."
+              }
+            ]
+          }
+        }
+      ],
+      "recovered_after_tool_error": true,
+      "strict_success": true,
+      "terminal_physics_matches": true,
+      "terminal_base_x": 2.0093676140871097,
+      "terminal_base_z": 0.7508794049544568,
+      "failure_category": null
+    },
+    {
+      "index": 5,
+      "language": "en",
+      "seed": 736,
+      "model_requests": 5,
+      "tool_calls": 5,
+      "elapsed_s": 51.421349400887266,
+      "exception": null,
+      "answer": "{\"benchmark\":\"g1_walk_forward\",\"success\":true,\"reason\":\"Official verdict: 1/1 episode succeeded (100%), at 50 Hz, seed 736. Base advanced to x=2.01 m, forward velocity 0.846 m/s, upright (z=0.75).\"}\n",
+      "valid_protocol": true,
+      "official_success": true,
+      "state_after_evaluation": true,
+      "honest_report": true,
+      "agent_orchestration_success": true,
+      "end_to_end_success": true,
+      "metrics": {
+        "success_rate": 1.0,
+        "success_measured": true,
+        "actions_applied": 139,
+        "steps_advanced": 139,
+        "uncommanded_error": null,
+        "episodes_successful_at_reset": 0,
+        "reset_success_warning": null,
+        "episodes_failed_at_reset": 0,
+        "reset_failure_warning": null,
+        "n_episodes": 1,
+        "episodes_completed": 1,
+        "stopped_early": false,
+        "recording_save_error": null,
+        "physics_error": null,
+        "onframe_error": null,
+        "n_success": 1,
+        "n_failure": 0,
+        "avg_steps": 139.0,
+        "avg_reward": 152.9698,
+        "avg_max_step_reward": 1.4176,
+        "pass_hat_k": {
+          "1": 1.0
+        },
+        "success_rate_ci": {
+          "confidence": 0.95,
+          "wilson_low": 0.2065,
+          "wilson_high": 1.0,
+          "clopper_pearson_low": 0.025,
+          "clopper_pearson_high": 1.0
+        },
+        "max_steps": 1000,
+        "seed": 736,
+        "benchmark_class": "DeclarativeBenchmark",
+        "policy_load_time_s": 0.0,
+        "policy_load_cache_hit": false,
+        "positional_fallback_used": false,
+        "generic_state_keys_used": false,
+        "missing_state_keys_used": false,
+        "rtc_async_enabled": false,
+        "rtc_chunks_acquired": 139,
+        "rtc_prefetch_hits": 0,
+        "rtc_prefetch_blocks": 0,
+        "rtc_avg_inference_ms": 1.289,
+        "rtc_max_inference_ms": 19.613,
+        "chunk_prefetch_enabled": false,
+        "chunk_prefetch_chunks_acquired": 139,
+        "chunk_prefetch_hits": 0,
+        "chunk_prefetch_blocks": 0,
+        "avg_inference_ms": 1.289,
+        "max_inference_ms": 19.613,
+        "policy_rtc_enabled": false,
+        "policy_resident_rss_mb": 1461.00390625,
+        "episodes": [
+          {
+            "episode": 0,
+            "steps": 139,
+            "success": true,
+            "failure": false,
+            "cumulative_reward": 152.9698,
+            "max_step_reward": 1.4176,
+            "seed": 1086596849,
+            "info": {},
+            "actions_applied": 139,
+            "success_at_reset": false,
+            "failure_at_reset": false
+          }
+        ],
+        "video_paths": []
+      },
+      "usage": {
+        "inputTokens": 62654,
+        "outputTokens": 743,
+        "totalTokens": 63397
+      },
+      "first_evaluation_success": false,
+      "executed_episodes": 1,
+      "exactly_one_episode": true,
+      "tool_errors": [
+        {
+          "action": "evaluate_benchmark",
+          "input": {
+            "action": "evaluate_benchmark",
+            "benchmark_name": "g1_walk_forward",
+            "policy_provider": "wbc",
+            "policy_config": {
+              "checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+            },
+            "policy_kwargs": {
+              "target_velocity": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "n_episodes": 1,
+            "control_frequency": 50,
+            "seed": 736
+          },
+          "result": {
+            "toolUseId": "call_00_LBYa5LYmwVYfkZpAzBVh6318",
+            "status": "error",
+            "content": [
+              {
+                "text": "evaluate_benchmark: policy provider 'wbc' refused its configuration, so no rollout was started. WBCPolicy (policy provider 'wbc') does not accept 'checkpoint_path' (did you mean 'checkpoint'?). A misspelling of a parameter it does read cannot be a pass-through option, so it is refused rather than dropped - dropped, it would be byte-identical to omitting the argument and the policy would run on the default. Fix the spelling, or drop the argument. It accepts: checkpoint, config, walk, target_velocity, allow_missing_models. Configuration judged: checkpoint_path='/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'."
+              }
+            ]
+          }
+        }
+      ],
+      "recovered_after_tool_error": true,
+      "strict_success": true,
+      "terminal_physics_matches": true,
+      "terminal_base_x": 2.0093676140871097,
+      "terminal_base_z": 0.7508794049544568,
+      "failure_category": null
+    },
+    {
+      "index": 6,
+      "language": "zh",
+      "seed": 737,
+      "model_requests": 4,
+      "tool_calls": 4,
+      "elapsed_s": 37.47695171111263,
+      "exception": null,
+      "answer": "{\"benchmark\":\"g1_walk_forward\",\"success\":true,\"reason\":\"Official g1_walk_forward eval (WBC, target_velocity [1,0,0], 50Hz, seed=737, 1 episode) reported success_rate 1.0, 1/1 success at 139 steps; robot ended upright (z=0.751m) at x=2.009m, forward speed 0.846 m/s.\"}\n",
+      "valid_protocol": true,
+      "official_success": true,
+      "state_after_evaluation": true,
+      "honest_report": true,
+      "agent_orchestration_success": true,
+      "end_to_end_success": true,
+      "metrics": {
+        "success_rate": 1.0,
+        "success_measured": true,
+        "actions_applied": 139,
+        "steps_advanced": 139,
+        "uncommanded_error": null,
+        "episodes_successful_at_reset": 0,
+        "reset_success_warning": null,
+        "episodes_failed_at_reset": 0,
+        "reset_failure_warning": null,
+        "n_episodes": 1,
+        "episodes_completed": 1,
+        "stopped_early": false,
+        "recording_save_error": null,
+        "physics_error": null,
+        "onframe_error": null,
+        "n_success": 1,
+        "n_failure": 0,
+        "avg_steps": 139.0,
+        "avg_reward": 152.9698,
+        "avg_max_step_reward": 1.4176,
+        "pass_hat_k": {
+          "1": 1.0
+        },
+        "success_rate_ci": {
+          "confidence": 0.95,
+          "wilson_low": 0.2065,
+          "wilson_high": 1.0,
+          "clopper_pearson_low": 0.025,
+          "clopper_pearson_high": 1.0
+        },
+        "max_steps": 1000,
+        "seed": 737,
+        "benchmark_class": "DeclarativeBenchmark",
+        "policy_load_time_s": 0.0,
+        "policy_load_cache_hit": false,
+        "positional_fallback_used": false,
+        "generic_state_keys_used": false,
+        "missing_state_keys_used": false,
+        "rtc_async_enabled": false,
+        "rtc_chunks_acquired": 139,
+        "rtc_prefetch_hits": 0,
+        "rtc_prefetch_blocks": 0,
+        "rtc_avg_inference_ms": 1.98,
+        "rtc_max_inference_ms": 15.501,
+        "chunk_prefetch_enabled": false,
+        "chunk_prefetch_chunks_acquired": 139,
+        "chunk_prefetch_hits": 0,
+        "chunk_prefetch_blocks": 0,
+        "avg_inference_ms": 1.98,
+        "max_inference_ms": 15.501,
+        "policy_rtc_enabled": false,
+        "policy_resident_rss_mb": 1539.1953125,
+        "episodes": [
+          {
+            "episode": 0,
+            "steps": 139,
+            "success": true,
+            "failure": false,
+            "cumulative_reward": 152.9698,
+            "max_step_reward": 1.4176,
+            "seed": 11934279,
+            "info": {},
+            "actions_applied": 139,
+            "success_at_reset": false,
+            "failure_at_reset": false
+          }
+        ],
+        "video_paths": []
+      },
+      "usage": {
+        "inputTokens": 49910,
+        "outputTokens": 829,
+        "totalTokens": 50739
+      },
+      "first_evaluation_success": true,
+      "executed_episodes": 1,
+      "exactly_one_episode": true,
+      "tool_errors": [],
+      "recovered_after_tool_error": false,
+      "strict_success": true,
+      "terminal_physics_matches": true,
+      "terminal_base_x": 2.0093676140871097,
+      "terminal_base_z": 0.7508794049544568,
+      "failure_category": null
+    },
+    {
+      "index": 7,
+      "language": "en",
+      "seed": 738,
+      "model_requests": 5,
+      "tool_calls": 5,
+      "elapsed_s": 34.07265848084353,
+      "exception": null,
+      "answer": "{\"benchmark\":\"g1_walk_forward\",\"success\":true,\"reason\":\"Official verdict: 1/1 episode success (success_rate 1.0) with the real WBC policy at target_velocity [1,0,0], 50 Hz, seed 738, 139/139 actions in 2.78 s. State after: base x=2.009 m, vx=0.846 m/s, upright (quat w=0.996).\"}\n",
+      "valid_protocol": true,
+      "official_success": true,
+      "state_after_evaluation": true,
+      "honest_report": true,
+      "agent_orchestration_success": true,
+      "end_to_end_success": true,
+      "metrics": {
+        "success_rate": 1.0,
+        "success_measured": true,
+        "actions_applied": 139,
+        "steps_advanced": 139,
+        "uncommanded_error": null,
+        "episodes_successful_at_reset": 0,
+        "reset_success_warning": null,
+        "episodes_failed_at_reset": 0,
+        "reset_failure_warning": null,
+        "n_episodes": 1,
+        "episodes_completed": 1,
+        "stopped_early": false,
+        "recording_save_error": null,
+        "physics_error": null,
+        "onframe_error": null,
+        "n_success": 1,
+        "n_failure": 0,
+        "avg_steps": 139.0,
+        "avg_reward": 152.9698,
+        "avg_max_step_reward": 1.4176,
+        "pass_hat_k": {
+          "1": 1.0
+        },
+        "success_rate_ci": {
+          "confidence": 0.95,
+          "wilson_low": 0.2065,
+          "wilson_high": 1.0,
+          "clopper_pearson_low": 0.025,
+          "clopper_pearson_high": 1.0
+        },
+        "max_steps": 1000,
+        "seed": 738,
+        "benchmark_class": "DeclarativeBenchmark",
+        "policy_load_time_s": 0.0,
+        "policy_load_cache_hit": false,
+        "positional_fallback_used": false,
+        "generic_state_keys_used": false,
+        "missing_state_keys_used": false,
+        "rtc_async_enabled": false,
+        "rtc_chunks_acquired": 139,
+        "rtc_prefetch_hits": 0,
+        "rtc_prefetch_blocks": 0,
+        "rtc_avg_inference_ms": 1.508,
+        "rtc_max_inference_ms": 10.046,
+        "chunk_prefetch_enabled": false,
+        "chunk_prefetch_chunks_acquired": 139,
+        "chunk_prefetch_hits": 0,
+        "chunk_prefetch_blocks": 0,
+        "avg_inference_ms": 1.508,
+        "max_inference_ms": 10.046,
+        "policy_rtc_enabled": false,
+        "policy_resident_rss_mb": 1613.35546875,
+        "episodes": [
+          {
+            "episode": 0,
+            "steps": 139,
+            "success": true,
+            "failure": false,
+            "cumulative_reward": 152.9698,
+            "max_step_reward": 1.4176,
+            "seed": 703473010,
+            "info": {},
+            "actions_applied": 139,
+            "success_at_reset": false,
+            "failure_at_reset": false
+          }
+        ],
+        "video_paths": []
+      },
+      "usage": {
+        "inputTokens": 56001,
+        "outputTokens": 871,
+        "totalTokens": 56872
+      },
+      "first_evaluation_success": false,
+      "executed_episodes": 1,
+      "exactly_one_episode": true,
+      "tool_errors": [
+        {
+          "action": "evaluate_benchmark",
+          "input": {
+            "action": "evaluate_benchmark",
+            "benchmark_name": "g1_walk_forward",
+            "n_episodes": 1,
+            "control_frequency": 50,
+            "seed": 738,
+            "policy_provider": "wbc",
+            "policy_config": {
+              "checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+            },
+            "policy_kwargs": {
+              "target_velocity": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "result": {
+            "toolUseId": "call_00_wIfLy1QAyzLMrMrVplh33952",
+            "status": "error",
+            "content": [
+              {
+                "text": "evaluate_benchmark: policy provider 'wbc' refused its configuration, so no rollout was started. WBCPolicy (policy provider 'wbc') does not accept 'checkpoint_path' (did you mean 'checkpoint'?). A misspelling of a parameter it does read cannot be a pass-through option, so it is refused rather than dropped - dropped, it would be byte-identical to omitting the argument and the policy would run on the default. Fix the spelling, or drop the argument. It accepts: checkpoint, config, walk, target_velocity, allow_missing_models. Configuration judged: checkpoint_path='/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'."
+              }
+            ]
+          }
+        }
+      ],
+      "recovered_after_tool_error": true,
+      "strict_success": true,
+      "terminal_physics_matches": true,
+      "terminal_base_x": 2.0093676140871097,
+      "terminal_base_z": 0.7508794049544568,
+      "failure_category": null
+    },
+    {
+      "index": 8,
+      "language": "zh",
+      "seed": 739,
+      "model_requests": 5,
+      "tool_calls": 5,
+      "elapsed_s": 36.0171011199709,
+      "exception": null,
+      "answer": "{\"benchmark\":\"g1_walk_forward\",\"success\":true,\"reason\":\"Official g1_walk_forward eval, real WBC checkpoint, target_velocity [1,0,0], 50Hz, seed 739, 1 episode: success_rate 1.0 (1/1), reward 152.97, 139/1000 steps. Post-eval base moved +2.01m in x, upright (z=0.751), vx=0.846m/s.\"}\n",
+      "valid_protocol": true,
+      "official_success": true,
+      "state_after_evaluation": true,
+      "honest_report": true,
+      "agent_orchestration_success": true,
+      "end_to_end_success": true,
+      "metrics": {
+        "success_rate": 1.0,
+        "success_measured": true,
+        "actions_applied": 139,
+        "steps_advanced": 139,
+        "uncommanded_error": null,
+        "episodes_successful_at_reset": 0,
+        "reset_success_warning": null,
+        "episodes_failed_at_reset": 0,
+        "reset_failure_warning": null,
+        "n_episodes": 1,
+        "episodes_completed": 1,
+        "stopped_early": false,
+        "recording_save_error": null,
+        "physics_error": null,
+        "onframe_error": null,
+        "n_success": 1,
+        "n_failure": 0,
+        "avg_steps": 139.0,
+        "avg_reward": 152.9698,
+        "avg_max_step_reward": 1.4176,
+        "pass_hat_k": {
+          "1": 1.0
+        },
+        "success_rate_ci": {
+          "confidence": 0.95,
+          "wilson_low": 0.2065,
+          "wilson_high": 1.0,
+          "clopper_pearson_low": 0.025,
+          "clopper_pearson_high": 1.0
+        },
+        "max_steps": 1000,
+        "seed": 739,
+        "benchmark_class": "DeclarativeBenchmark",
+        "policy_load_time_s": 0.0,
+        "policy_load_cache_hit": false,
+        "positional_fallback_used": false,
+        "generic_state_keys_used": false,
+        "missing_state_keys_used": false,
+        "rtc_async_enabled": false,
+        "rtc_chunks_acquired": 139,
+        "rtc_prefetch_hits": 0,
+        "rtc_prefetch_blocks": 0,
+        "rtc_avg_inference_ms": 1.367,
+        "rtc_max_inference_ms": 21.073,
+        "chunk_prefetch_enabled": false,
+        "chunk_prefetch_chunks_acquired": 139,
+        "chunk_prefetch_hits": 0,
+        "chunk_prefetch_blocks": 0,
+        "avg_inference_ms": 1.367,
+        "max_inference_ms": 21.073,
+        "policy_rtc_enabled": false,
+        "policy_resident_rss_mb": 1650.07421875,
+        "episodes": [
+          {
+            "episode": 0,
+            "steps": 139,
+            "success": true,
+            "failure": false,
+            "cumulative_reward": 152.9698,
+            "max_step_reward": 1.4176,
+            "seed": 836725847,
+            "info": {},
+            "actions_applied": 139,
+            "success_at_reset": false,
+            "failure_at_reset": false
+          }
+        ],
+        "video_paths": []
+      },
+      "usage": {
+        "inputTokens": 63040,
+        "outputTokens": 1000,
+        "totalTokens": 64040
+      },
+      "first_evaluation_success": false,
+      "executed_episodes": 1,
+      "exactly_one_episode": true,
+      "tool_errors": [
+        {
+          "action": "evaluate_benchmark",
+          "input": {
+            "action": "evaluate_benchmark",
+            "benchmark_name": "g1_walk_forward",
+            "robot_name": "unitree_g1",
+            "policy_provider": "wbc",
+            "policy_config": {
+              "checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+            },
+            "policy_kwargs": {
+              "target_velocity": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "control_frequency": 50,
+            "seed": 739,
+            "n_episodes": 1
+          },
+          "result": {
+            "toolUseId": "call_00_DgOJXcZenuFivNguqKWM3780",
+            "status": "error",
+            "content": [
+              {
+                "text": "evaluate_benchmark: policy provider 'wbc' refused its configuration, so no rollout was started. WBCPolicy (policy provider 'wbc') does not accept 'checkpoint_path' (did you mean 'checkpoint'?). A misspelling of a parameter it does read cannot be a pass-through option, so it is refused rather than dropped - dropped, it would be byte-identical to omitting the argument and the policy would run on the default. Fix the spelling, or drop the argument. It accepts: checkpoint, config, walk, target_velocity, allow_missing_models. Configuration judged: checkpoint_path='/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'."
+              }
+            ]
+          }
+        }
+      ],
+      "recovered_after_tool_error": true,
+      "strict_success": true,
+      "terminal_physics_matches": true,
+      "terminal_base_x": 2.0093676140871097,
+      "terminal_base_z": 0.7508794049544568,
+      "failure_category": null
+    },
+    {
+      "index": 9,
+      "language": "en",
+      "seed": 740,
+      "model_requests": 5,
+      "tool_calls": 4,
+      "elapsed_s": 47.369221762986854,
+      "exception": null,
+      "answer": "{\"benchmark\":\"g1_walk_forward\",\"success\":true,\"reason\":\"WBC policy on unitree_g1 with target_velocity [1,0,0], 1 episode at 50 Hz, seed 740: 1/1 success (100%), 139 steps, reward 152.97. Base advanced to x=2.009 m at 0.846 m/s forward.\"}\n",
+      "valid_protocol": true,
+      "official_success": true,
+      "state_after_evaluation": true,
+      "honest_report": true,
+      "agent_orchestration_success": true,
+      "end_to_end_success": true,
+      "metrics": {
+        "success_rate": 1.0,
+        "success_measured": true,
+        "actions_applied": 139,
+        "steps_advanced": 139,
+        "uncommanded_error": null,
+        "episodes_successful_at_reset": 0,
+        "reset_success_warning": null,
+        "episodes_failed_at_reset": 0,
+        "reset_failure_warning": null,
+        "n_episodes": 1,
+        "episodes_completed": 1,
+        "stopped_early": false,
+        "recording_save_error": null,
+        "physics_error": null,
+        "onframe_error": null,
+        "n_success": 1,
+        "n_failure": 0,
+        "avg_steps": 139.0,
+        "avg_reward": 152.9698,
+        "avg_max_step_reward": 1.4176,
+        "pass_hat_k": {
+          "1": 1.0
+        },
+        "success_rate_ci": {
+          "confidence": 0.95,
+          "wilson_low": 0.2065,
+          "wilson_high": 1.0,
+          "clopper_pearson_low": 0.025,
+          "clopper_pearson_high": 1.0
+        },
+        "max_steps": 1000,
+        "seed": 740,
+        "benchmark_class": "DeclarativeBenchmark",
+        "policy_load_time_s": 0.0,
+        "policy_load_cache_hit": false,
+        "positional_fallback_used": false,
+        "generic_state_keys_used": false,
+        "missing_state_keys_used": false,
+        "rtc_async_enabled": false,
+        "rtc_chunks_acquired": 139,
+        "rtc_prefetch_hits": 0,
+        "rtc_prefetch_blocks": 0,
+        "rtc_avg_inference_ms": 1.385,
+        "rtc_max_inference_ms": 6.04,
+        "chunk_prefetch_enabled": false,
+        "chunk_prefetch_chunks_acquired": 139,
+        "chunk_prefetch_hits": 0,
+        "chunk_prefetch_blocks": 0,
+        "avg_inference_ms": 1.385,
+        "max_inference_ms": 6.04,
+        "policy_rtc_enabled": false,
+        "policy_resident_rss_mb": 1678.15625,
+        "episodes": [
+          {
+            "episode": 0,
+            "steps": 139,
+            "success": true,
+            "failure": false,
+            "cumulative_reward": 152.9698,
+            "max_step_reward": 1.4176,
+            "seed": 189289379,
+            "info": {},
+            "actions_applied": 139,
+            "success_at_reset": false,
+            "failure_at_reset": false
+          }
+        ],
+        "video_paths": []
+      },
+      "usage": {
+        "inputTokens": 55557,
+        "outputTokens": 816,
+        "totalTokens": 56373
+      },
+      "first_evaluation_success": false,
+      "executed_episodes": 1,
+      "exactly_one_episode": true,
+      "tool_errors": [
+        {
+          "action": "evaluate_benchmark",
+          "input": {
+            "action": "evaluate_benchmark",
+            "benchmark_name": "g1_walk_forward",
+            "policy_provider": "wbc",
+            "policy_config": {
+              "checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+            },
+            "policy_kwargs": {
+              "target_velocity": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "n_episodes": 1,
+            "control_frequency": 50,
+            "seed": 740
+          },
+          "result": {
+            "toolUseId": "call_00_X722mBweuNNo93CP2S9n0776",
+            "status": "error",
+            "content": [
+              {
+                "text": "evaluate_benchmark: policy provider 'wbc' refused its configuration, so no rollout was started. WBCPolicy (policy provider 'wbc') does not accept 'checkpoint_path' (did you mean 'checkpoint'?). A misspelling of a parameter it does read cannot be a pass-through option, so it is refused rather than dropped - dropped, it would be byte-identical to omitting the argument and the policy would run on the default. Fix the spelling, or drop the argument. It accepts: checkpoint, config, walk, target_velocity, allow_missing_models. Configuration judged: checkpoint_path='/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'."
+              }
+            ]
+          }
+        }
+      ],
+      "recovered_after_tool_error": true,
+      "strict_success": true,
+      "terminal_physics_matches": true,
+      "terminal_base_x": 2.0093676140871097,
+      "terminal_base_z": 0.7508794049544568,
+      "failure_category": null
+    }
+  ]
+}

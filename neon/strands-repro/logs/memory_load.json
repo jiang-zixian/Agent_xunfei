@@ -1,0 +1,76 @@
+{
+  "phase": "load",
+  "pid": 948776,
+  "results": [
+    {
+      "status": "success",
+      "content": [
+        {
+          "text": "RE-GROUNDING CONTRACT: This trace is a solution skeleton from a reference scene, not an executable macro. Reuse the procedural structure (primitive ordering, where policy calls sit, transition points), but NEVER replay literal coordinates or spatial arguments - they are reference-scene bindings. Re-localize every object from the current observation before acting, and verify each step's outcome against the current scene, not against the trace."
+        },
+        {
+          "text": "Loaded trace for task 'g1_physics_probe' (7 steps)"
+        },
+        {
+          "json": {
+            "regrounding_contract": "RE-GROUNDING CONTRACT: This trace is a solution skeleton from a reference scene, not an executable macro. Reuse the procedural structure (primitive ordering, where policy calls sit, transition points), but NEVER replay literal coordinates or spatial arguments - they are reference-scene bindings. Re-localize every object from the current observation before acting, and verify each step's outcome against the current scene, not against the trace.",
+            "task": "g1_physics_probe",
+            "trace": [
+              {
+                "action": "get_robot_state"
+              },
+              {
+                "action": "get_state"
+              },
+              {
+                "action": "step",
+                "n_steps": 100
+              },
+              {
+                "action": "get_robot_state"
+              },
+              {
+                "action": "step",
+                "n_steps": 50
+              },
+              {
+                "action": "get_robot_state"
+              },
+              {
+                "action": "get_robot_state",
+                "robot_name": "unitree_g1"
+              }
+            ],
+            "summary": {
+              "provenance": {
+                "backend": "mujoco",
+                "robot": "unitree_g1",
+                "saved_at": "2026-10-20T16:52:17+0800",
+                "strands_robots_version": "0.5.4.dev74+ga3323879"
+              },
+              "scope": "actual observed tool calls only; this is no walking controller",
+              "strategy": "query current state then step and verify",
+              "task": "inspect G1, advance MuJoCo, verify state"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "status": "success",
+      "content": [
+        {
+          "text": "Global memory (0 success rules, 1 failure models):\nFailure models:\n- A nonexistent G1 joint is rejected; inspect current joint names instead of assuming a command succeeded."
+        },
+        {
+          "json": {
+            "success_rules": [],
+            "failure_models": [
+              "A nonexistent G1 joint is rejected; inspect current joint names instead of assuming a command succeeded."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

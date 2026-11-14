@@ -1,0 +1,28 @@
+
+initialized  
+user  
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+final  ORCHID-731. The last physics test chose 50 more steps, not reset: base height 0.7916 m exceeded the 0.5 m thre
+user  
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+tool_call set_joint_positions 
+tool_result set_joint_positions 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+tool_call get_robot_state 
+tool_result get_robot_state 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+final  Error: "Joint 'unicorn_joint' not found" — nothing written (all-or-nothing). Robot still exists: 29 joints, ba
+user  
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+final  No backflip action exists. The tool offers only move_to, set_gripper, rotate_wrist, and locomotion/wbc policie
+final_render  

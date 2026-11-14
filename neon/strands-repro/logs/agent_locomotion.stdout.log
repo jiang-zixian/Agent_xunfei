@@ -1,0 +1,28 @@
+
+initialized  
+user  
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+tool_call run_policy 
+tool_result run_policy 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+tool_call get_robot_state 
+tool_result get_robot_state 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+tool_call run_policy 
+tool_result run_policy 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+tool_call get_robot_state 
+tool_result get_robot_state 
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+final  ORCHID-731. WBC [0.4,0,0] moved base x: 0.000→0.524 m in 2 s (video saved). Base z=0.7454 >0.5, so I ran the [
+final_render  

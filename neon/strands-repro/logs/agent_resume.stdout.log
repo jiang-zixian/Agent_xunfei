@@ -1,0 +1,10 @@
+
+initialized  
+user  
+before_model  
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+after_model  
+final  **Experiment label:** `ORCHID-731`
+
+**Nonexistent joint tested:** `unicorn_joint` — requested at position 0.2 
+final_render  

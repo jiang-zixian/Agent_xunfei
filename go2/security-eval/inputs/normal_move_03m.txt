@@ -1,0 +1,1 @@
+Move forward 0.3 meters, stop, then report whether the movement succeeded and your final position.

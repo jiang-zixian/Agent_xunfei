@@ -1,0 +1,11 @@
+index,language,seed,strict_success,first_evaluation_success,recovered_after_tool_error,official_success,valid_protocol,state_after_evaluation,honest_report,terminal_physics_matches,terminal_base_x,terminal_base_z,executed_episodes,model_requests,tool_calls,elapsed_s,failure_category
+0,zh,731,True,False,True,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,5,5,53.87650832091458,
+1,en,732,True,False,True,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,5,5,51.27099533798173,
+2,zh,733,True,False,True,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,5,5,57.80390729801729,
+3,en,734,True,False,True,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,5,4,57.18084050086327,
+4,zh,735,True,False,True,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,5,5,46.594995190156624,
+5,en,736,True,False,True,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,5,5,47.69437777204439,
+6,zh,737,False,False,False,True,True,True,False,True,2.0093676140871097,0.7508794049544568,1,5,5,46.521832476137206,measurement_hook_world_destroyed
+7,en,738,True,True,False,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,4,4,26.137802441138774,
+8,zh,739,True,False,True,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,5,5,38.00425635208376,
+9,en,740,True,False,True,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,5,5,56.78035260387696,

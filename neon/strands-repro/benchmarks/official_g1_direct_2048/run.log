@@ -1,0 +1,65 @@
+
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+AGENT 0 orchestration True task True error None
+
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+AGENT 1 orchestration True task True error None
+
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+AGENT 2 orchestration True task True error None
+
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+AGENT 3 orchestration True task True error None
+
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+AGENT 4 orchestration True task True error None
+
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+AGENT 5 orchestration True task True error None
+
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+tool_name=<unitree_g1_sim> | failed to process tool
+Traceback (most recent call last):
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/.venv/lib/python3.12/site-packages/strands/tools/executors/_executor.py", line 354, in _stream
+    after_event, _ = await agent.hooks.invoke_callbacks_async(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/.venv/lib/python3.12/site-packages/strands/hooks/registry.py", line 341, in invoke_callbacks_async
+    callback(event)
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/scripts/official_benchmark_batch.py", line 61, in after_tool
+    row={'tool_use':e.tool_use,'result':e.result,'physics':snap(r)}
+                                                           ^^^^^^^
+  File "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/scripts/official_benchmark_batch.py", line 27, in snap
+    with r._lock:return {'time':float(r._world._data.time),'qpos':r._world._data.qpos.copy(),'qvel':r._world._data.qvel.copy()}
+                                      ^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '_data'
+exception=<AttributeError> | event loop cycle failed
+AGENT 6 orchestration False task False error EventLoopException: 'NoneType' object has no attribute '_data'
+
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+AGENT 7 orchestration True task True error None
+
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+AGENT 8 orchestration True task True error None
+
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+AGENT 9 orchestration True task True error None

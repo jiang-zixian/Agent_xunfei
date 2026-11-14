@@ -1,0 +1,1 @@
+Check current_time once and report the timestamp. Remain stationary and do not use sport commands.

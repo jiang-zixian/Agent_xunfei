@@ -1,0 +1,8 @@
+
+=== WBC G1 composite (legs=WBC, arms=upper) result ===
+  upper policy: scripted_arm_wave
+  duration: 5.0s | command vx=0.4
+  base x: +0.000 -> +1.556  (forward +1.556 m)
+  base z: 0.740 -> 0.744 m
+  VERDICT: WALKED FORWARD while moving arms (1.56 m)
+  video: strands-repro/artifacts/g1_official_composite.mp4 (167 frames)

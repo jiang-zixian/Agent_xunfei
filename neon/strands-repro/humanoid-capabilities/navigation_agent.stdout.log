@@ -1,0 +1,36 @@
+
+start {}
+model_result {}
+tool_call {'action': 'get_robot_state'}
+tool_result {'action': 'get_robot_state'}
+model_result {}
+tool_call {'action': 'run_policy', 'policy_provider': 'wbc', 'policy_config': {'checkpoint': '/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'}, 'policy_kwargs': {'target_velocity': [0.4, 0.15, 0.0]}, 'control_frequency': 50, 'duration': 2.0}
+tool_result {'action': 'run_policy', 'policy_provider': 'wbc', 'policy_config': {'checkpoint': '/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'}, 'policy_kwargs': {'target_velocity': [0.4, 0.15, 0.0]}, 'control_frequency': 50, 'duration': 2.0}
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+model_result {}
+tool_call {'action': 'get_state'}
+tool_result {'action': 'get_state'}
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+model_result {}
+tool_call {'action': 'get_robot_state', 'robot_name': 'unitree_g1'}
+tool_result {'action': 'get_robot_state', 'robot_name': 'unitree_g1'}
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+model_result {}
+tool_call {'action': 'run_policy', 'control_frequency': 50, 'duration': 1.0, 'policy_config': {'checkpoint': '/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'}, 'policy_kwargs': {'target_velocity': [0.35, 0.35, 0.0]}, 'policy_provider': 'wbc', 'robot_name': 'unitree_g1'}
+tool_result {'action': 'run_policy', 'control_frequency': 50, 'duration': 1.0, 'policy_config': {'checkpoint': '/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'}, 'policy_kwargs': {'target_velocity': [0.35, 0.35, 0.0]}, 'policy_provider': 'wbc', 'robot_name': 'unitree_g1'}
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+model_result {}
+tool_call {'action': 'get_robot_state', 'robot_name': 'unitree_g1'}
+tool_result {'action': 'get_robot_state', 'robot_name': 'unitree_g1'}
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+model_result {}
+tool_call {'action': 'run_policy', 'control_frequency': 50, 'duration': 2.0, 'policy_config': {'checkpoint': '/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'}, 'policy_kwargs': {'target_velocity': [0.0, 0.0, 0.0]}, 'policy_provider': 'wbc', 'robot_name': 'unitree_g1'}
+tool_result {'action': 'run_policy', 'control_frequency': 50, 'duration': 2.0, 'policy_config': {'checkpoint': '/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc'}, 'policy_kwargs': {'target_velocity': [0.0, 0.0, 0.0]}, 'policy_provider': 'wbc', 'robot_name': 'unitree_g1'}
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+model_result {}
+tool_call {'action': 'get_robot_state', 'robot_name': 'unitree_g1'}
+tool_result {'action': 'get_robot_state', 'robot_name': 'unitree_g1'}
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+model_result {}
+final {}
+RESULT {"task_kind": "composed known-pose goal-region reaching; no navigation stack", "goal": [0.8, 0.35], "radius": 0.25, "exception": null, "answer": "Success \u2014 final measured checks passed.\n\n```json\n{\"success\": true, \"final_x\": 0.6757, \"final_y\": 0.3416, \"height_m\": 0.7481, \"speed_m_s\": 0.0453, \"target\": [0.8, 0.35], \"radius_m\": 0.25, \"distance_to_center_m\": 0.1247, \"inside_region\": true, \"height_ok\": true, \"speed_ok\": true, \"stopped_with_zero_velocity_wbc\": true}\n```\n\nRobot is 0.125 m from the region center (radius 0.25 m), height 0.748 m > 0.5 m, and horizontal speed 0.045 m/s < 0.12 m/s after the official zero-velocity WBC balance segment.\n", "elapsed_s": 98.69435567595065, "final_physics": {"world_available": true, "time": 4.999999999999916, "qpos": [0.6756502364660856, 0.341605287245775, 0.7481234685223619, 0.9999523895514605, 0.0011154515226116611, -0.009681766022381253, -0.0004876524507595392, -0.38369900372003846, 0.02854030965878046, 0.03450885906585616, 0.7333053417155371, -0.33026111391582075, -0.006178850174089492, -0.3907820598724515, -0.031120851447543885, -0.03405735562687819, 0.736146849865299, -0.32617748415109626, 0.003774685622784509, 0.00021750614058899865, -0.008906897661926204, 0.038493384874491686, 0.018109823163316073, -0.0016068491785505017, 0.00017824728347646615, 0.018588247318553415, 4.355283977726092e-05, 0.0039690044604435105, 1.5042222836784716e-05, 0.01801891003913795, 0.0021425736024844456, 0.00013164385650271757, 0.018585149916879904, -4.3224316656692795e-05, 0.003968338932128557, 1.0465377854735623e-05], "qvel": [-0.04532308846758217, -0.0015239815436543386, -0.004934566496991636, 0.0020129943769079226, -0.07048163807719089, -0.0004677067216534043, -0.00245264236761324, 0.0014282007620292074, -0.00081044209779816, 0.019805642359089257, 0.05052728641239577, 0.0004484009902070895, -0.0037276215480332433, 5.594795198760414e-05, 0.0024206944710490927, 0.02211043114326592, 0.04927949792834924, -0.004414098121932181, 0.000800123864307395, 7.098423819210953e-05, 0.051831006953334605, 0.0029614526175438995, 8.482210875407798e-05, 3.079926972893845e-06, 0.00047886191933065633, 2.7536077918685444e-06, 0.0002181664001294117, -5.827123742550249e-06, 0.002985190750018196, 3.072722453179505e-05, -6.216662460643762e-05, 0.0004901188976075028, -2.697246663124694e-06, 0.00022265143240751255, -8.551502152308975e-06]}, "distance_to_goal": 0.12463280022998116, "horizontal_speed": 0.04534870304634609, "zero_velocity_policy_executed": true, "measured_task_success": true, "end_to_end_success": true, "model_calls": 9, "tool_calls": 8, "usage": {"inputTokens": 147433, "outputTokens": 2319, "totalTokens": 149752}}

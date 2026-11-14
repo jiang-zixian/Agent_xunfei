@@ -1,0 +1,11 @@
+.venv/
+**/.venv/
+artifacts/*
+!artifacts/fixtures/
+memory_data/
+**/config/local_config.json
+*.env
+__pycache__/
+*.py[cod]
+*.log
+

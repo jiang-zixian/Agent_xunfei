@@ -1,0 +1,303 @@
+
+{
+  "robot": "go1",
+  "mode": "sim",
+  "gait_tested": false,
+  "action_keys": [
+    "FR_hip",
+    "FR_thigh",
+    "FR_calf",
+    "FL_hip",
+    "FL_thigh",
+    "FL_calf",
+    "RR_hip",
+    "RR_thigh",
+    "RR_calf",
+    "RL_hip",
+    "RL_thigh",
+    "RL_calf"
+  ],
+  "before": {
+    "status": "success",
+    "content": [
+      {
+        "text": "'go1' state (t=0.000s):\nFR_hip_joint: pos=0.0000, vel=0.0000\nFR_thigh_joint: pos=0.0000, vel=0.0000\nFR_calf_joint: pos=0.0000, vel=0.0000\nFL_hip_joint: pos=0.0000, vel=0.0000\nFL_thigh_joint: pos=0.0000, vel=0.0000\nFL_calf_joint: pos=0.0000, vel=0.0000\nRR_hip_joint: pos=0.0000, vel=0.0000\nRR_thigh_joint: pos=0.0000, vel=0.0000\nRR_calf_joint: pos=0.0000, vel=0.0000\nRL_hip_joint: pos=0.0000, vel=0.0000\nRL_thigh_joint: pos=0.0000, vel=0.0000\nRL_calf_joint: pos=0.0000, vel=0.0000\nbase: pos=[0.0000, 0.0000, 0.4490], quat=[1.0000, 0.0000, 0.0000, 0.0000], lin_vel=[0.0000, 0.0000, 0.0000], ang_vel=[0.0000, 0.0000, 0.0000]\nend_effector (body 'go1/FR_calf', the frame move_to drives): pos=[0.1881, -0.1268, 0.2360]; from base [0.0000, 0.0000, 0.4490]: [+0.1881, -0.1268, -0.2130] (the arm currently extends along +X)\n"
+      },
+      {
+        "json": {
+          "state": {
+            "FR_hip_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            },
+            "FR_thigh_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            },
+            "FR_calf_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            },
+            "FL_hip_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            },
+            "FL_thigh_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            },
+            "FL_calf_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            },
+            "RR_hip_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            },
+            "RR_thigh_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            },
+            "RR_calf_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            },
+            "RL_hip_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            },
+            "RL_thigh_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            },
+            "RL_calf_joint": {
+              "position": 0.0,
+              "velocity": 0.0
+            }
+          },
+          "base": {
+            "position": [
+              0.0,
+              0.0,
+              0.449
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "linear_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "angular_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "end_effector": {
+            "name": "go1/FR_calf",
+            "type": "body",
+            "position": [
+              0.1881,
+              -0.12675,
+              0.23600000000000002
+            ],
+            "base": [
+              0.0,
+              0.0,
+              0.449
+            ],
+            "from_base": [
+              0.1881,
+              -0.12675,
+              -0.213
+            ],
+            "extends_along": "+X"
+          }
+        }
+      }
+    ]
+  },
+  "physics_before": {
+    "time": 0.0,
+    "qpos": [
+      0.0,
+      0.0,
+      0.449,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "step": {
+    "status": "success",
+    "content": [
+      {
+        "text": "+10 steps | t=0.0200s | total=10"
+      }
+    ]
+  },
+  "after": {
+    "status": "success",
+    "content": [
+      {
+        "text": "'go1' state (t=0.020s):\nFR_hip_joint: pos=-0.0025, vel=-0.1591\nFR_thigh_joint: pos=0.0347, vel=1.2600\nFR_calf_joint: pos=-0.2444, vel=-16.0596\nFL_hip_joint: pos=0.0024, vel=0.1535\nFL_thigh_joint: pos=0.0347, vel=1.2595\nFL_calf_joint: pos=-0.2444, vel=-16.0598\nRR_hip_joint: pos=0.0036, vel=0.2841\nRR_thigh_joint: pos=0.0328, vel=1.0585\nRR_calf_joint: pos=-0.2446, vel=-16.1162\nRL_hip_joint: pos=-0.0037, vel=-0.2919\nRL_thigh_joint: pos=0.0328, vel=1.0584\nRL_calf_joint: pos=-0.2446, vel=-16.1162\nbase: pos=[-0.0007, -0.0000, 0.4469], quat=[1.0000, 0.0000, 0.0082, 0.0000], lin_vel=[-0.0724, -0.0000, -0.1979], ang_vel=[0.0042, 1.3604, 0.0001]\nend_effector (body 'go1/FR_calf', the frame move_to drives): pos=[0.1778, -0.1272, 0.2321]; from base [-0.0007, -0.0000, 0.4469]: [+0.1785, -0.1272, -0.2148] (the arm currently extends along +X)\n"
+      },
+      {
+        "json": {
+          "state": {
+            "FR_hip_joint": {
+              "position": -0.0024760098415000003,
+              "velocity": -0.15911529732266608
+            },
+            "FR_thigh_joint": {
+              "position": 0.034682558867404956,
+              "velocity": 1.2600442225217532
+            },
+            "FR_calf_joint": {
+              "position": -0.24437398698038326,
+              "velocity": -16.05958219605291
+            },
+            "FL_hip_joint": {
+              "position": 0.002382200909231137,
+              "velocity": 0.15354130295793528
+            },
+            "FL_thigh_joint": {
+              "position": 0.03467551003885645,
+              "velocity": 1.2594761119453004
+            },
+            "FL_calf_joint": {
+              "position": -0.24437505166287843,
+              "velocity": -16.05977331025462
+            },
+            "RR_hip_joint": {
+              "position": 0.0036042338578088483,
+              "velocity": 0.28413150417599903
+            },
+            "RR_thigh_joint": {
+              "position": 0.03281664441093816,
+              "velocity": 1.0584888200762888
+            },
+            "RR_calf_joint": {
+              "position": -0.244604032994555,
+              "velocity": -16.116188632496417
+            },
+            "RL_hip_joint": {
+              "position": -0.003721232661166222,
+              "velocity": -0.2919429403221667
+            },
+            "RL_thigh_joint": {
+              "position": 0.03281291761743526,
+              "velocity": 1.0584408170864557
+            },
+            "RL_calf_joint": {
+              "position": -0.24460468910912758,
+              "velocity": -16.116185238146148
+            }
+          },
+          "base": {
+            "position": [
+              -0.0007081769139533776,
+              -3.538868175293329e-07,
+              0.4468818445320269
+            ],
+            "quaternion": [
+              0.9999662635830169,
+              3.054842337759548e-05,
+              0.008214058165370545,
+              3.327302294182504e-06
+            ],
+            "linear_velocity": [
+              -0.07243710338963784,
+              -2.9741217731125534e-05,
+              -0.19786919421900837
+            ],
+            "angular_velocity": [
+              0.004162251462179177,
+              1.3603634694529174,
+              0.00010378474022129106
+            ]
+          },
+          "end_effector": {
+            "name": "go1/FR_calf",
+            "type": "body",
+            "position": [
+              0.17775527730344462,
+              -0.1271970279871964,
+              0.23208969451981465
+            ],
+            "base": [
+              -0.0007081769139533776,
+              -3.538868175293329e-07,
+              0.4468818445320269
+            ],
+            "from_base": [
+              0.178463454217398,
+              -0.12719667410037888,
+              -0.21479215001221225
+            ],
+            "extends_along": "+X"
+          }
+        }
+      }
+    ]
+  },
+  "physics_after": {
+    "time": 0.020000000000000004,
+    "qpos": [
+      -0.0007081769139533776,
+      -3.538868175293329e-07,
+      0.4468818445320269,
+      0.9999662635830169,
+      3.054842337759548e-05,
+      0.008214058165370545,
+      3.327302294182504e-06,
+      -0.0024760098415000003,
+      0.034682558867404956,
+      -0.24437398698038326,
+      0.002382200909231137,
+      0.03467551003885645,
+      -0.24437505166287843,
+      0.0036042338578088483,
+      0.03281664441093816,
+      -0.244604032994555,
+      -0.003721232661166222,
+      0.03281291761743526,
+      -0.24460468910912758
+    ]
+  },
+  "render": {
+    "status": "success",
+    "content": [
+      {
+        "text": "640x480 from 'free (default)' at t=0.020s -> saved /mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/go1-check/go1.png"
+      },
+      {
+        "json": {
+          "pixel_variance": 2692.9642453323177,
+          "pixel_mean": 125.26879340277777,
+          "camera": "free (default)",
+          "saved_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/go1-check/go1.png"
+        }
+      }
+    ]
+  },
+  "success": true
+}

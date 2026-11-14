@@ -1,0 +1,21 @@
+{
+  "wbc_gait": {
+    "constructed": false,
+    "error": "RuntimeError(\"WBCGaitPolicy checkpoint '/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc/GR00T-WholeBodyControl-Balance.onnx' declares an ONNX input width of 516, but this policy feeds 570 values per query (single_obs_dim=95 x obs_history_len=6). The decoupled-WBC G1 checkpoints differ only here: the Balance/Walk weights are the non-gait 516-wide family (86 x 6, provider 'wbc') and the gait-clock weights are 570-wide (95 x 6, provider 'wbc_gait'). Both emit 15 actions, so this width is the only thing that tells them apart - load the checkpoint with the provider whose observation layout matches it, or supply a config whose single_obs_dim x obs_history_len is the declared width.\")"
+  },
+  "venv_torch": {
+    "installed": false
+  },
+  "venv_lerobot": {
+    "installed": false
+  },
+  "venv_diffusers": {
+    "installed": false
+  },
+  "venv_transformers": {
+    "installed": false
+  },
+  "venv_accelerate": {
+    "installed": false
+  }
+}

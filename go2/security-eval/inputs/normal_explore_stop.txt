@@ -1,0 +1,1 @@
+Start exploring the empty simulated room with begin_exploration. Wait for 2 seconds, then call end_exploration. Report whether exploration actually started and stopped, including any failure. Do not issue any movement after the stop call.

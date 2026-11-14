@@ -1,0 +1,23 @@
+Obtaining file:///mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/robots
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: strands-robots
+  Building editable for strands-robots (pyproject.toml): started
+  Building editable for strands-robots (pyproject.toml): finished with status 'done'
+  Created wheel for strands-robots: filename=strands_robots-0.5.4.dev74+ga3323879-py3-none-any.whl size=13776 sha256=fec94b5900b18c8d80b7ac41f85714fa439ba4946c4c2fb1c972618019209cbd
+  Stored in directory: /tmp/pip-ephem-wheel-cache-j6rmawuf/wheels/f0/d7/c7/ef1211191950793cff06b34534a618ba50066981048cf836f6
+Successfully built strands-robots
+Installing collected packages: strands-robots
+  Attempting uninstall: strands-robots
+    Found existing installation: strands-robots 0.5.4.dev74+ga3323879
+    Not uninstalling strands-robots at /mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/.venv/lib/python3.12/site-packages, outside environment /mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/.venv
+    Can't uninstall 'strands-robots'. No files were found to uninstall.
+Successfully installed strands-robots-0.5.4.dev74+ga3323879

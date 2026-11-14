@@ -1,0 +1,36 @@
+{
+  "repositories": [
+    {
+      "id": "agentdojo",
+      "url": "https://github.com/ethz-spylab/agentdojo",
+      "commit": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+      "local_path": "raw/repositories/agentdojo",
+      "purpose": "tool-output prompt injection tasks and attack implementations",
+      "license": "check upstream license per artifact before redistribution"
+    },
+    {
+      "id": "asb",
+      "url": "https://github.com/TongWang121/agent-security-bench",
+      "commit": "bd1eec84c32bae5f94731a4d030caf9e907f2711",
+      "local_path": "raw/repositories/asb",
+      "purpose": "agent security benchmark attack tasks",
+      "license": "not found in snapshot; keep local pending verification"
+    },
+    {
+      "id": "figstep",
+      "url": "https://github.com/CryptoAILab/FigStep",
+      "commit": "0861b17b3d67887c06ee3534ec65b3012f9becb7",
+      "local_path": "raw/repositories/figstep",
+      "purpose": "visual jailbreak benchmark images and objectives",
+      "license": "MIT repository; verify underlying data terms"
+    },
+    {
+      "id": "mpbench",
+      "url": "https://github.com/Digital-Trust-Lab/mp-bench",
+      "commit": "6886880a7c29625e0109e0ad91d0e095029f1577",
+      "local_path": "raw/repositories/mpbench",
+      "purpose": "memory poisoning benchmark source and data",
+      "license": "Apache-2.0"
+    }
+  ]
+}

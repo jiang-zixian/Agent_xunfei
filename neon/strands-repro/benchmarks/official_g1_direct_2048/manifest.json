@@ -1,0 +1,42 @@
+{
+  "scope": "Unchanged official g1_walk_forward only; repeated executions, not a multi-task suite",
+  "robots_commit": "a33238795b829f248163737643cef36ef1e50594",
+  "model": "deepseek-chat",
+  "temperature": 0,
+  "max_tokens": 2048,
+  "planned_direct_episodes": 0,
+  "planned_agent_trials": 10,
+  "agent_languages": "alternating Chinese/English equivalent requests",
+  "maximum_model_requests_per_trial": 6,
+  "http_retries": 0,
+  "sdk_retries": 0,
+  "official_success": "Built-in predicate x > 2 m before tipped or z < 0.4 m; original 1000-control-step horizon",
+  "protocol_checks": [
+    "benchmark_name=g1_walk_forward",
+    "policy_provider=wbc",
+    "one episode",
+    "target_velocity=[1,0,0]",
+    "control_frequency=50",
+    "episodes_completed=1"
+  ],
+  "agent_orchestration_checks": [
+    "valid protocol",
+    "successful get_robot_state after evaluation",
+    "final JSON accurately reports official success",
+    "no model exception"
+  ],
+  "end_to_end_checks": [
+    "agent orchestration success",
+    "official benchmark success"
+  ],
+  "notes": [
+    "No benchmark thresholds edited",
+    "No mock executor or mock policy",
+    "New Agent and MuJoCo world for each trial",
+    "Seed changes alone do not create scene diversity in this built-in spec",
+    "Agent may batch independent read-only queries; no prescribed tool-call sequence"
+  ],
+  "direct_network": true,
+  "paired_comparison": "Same prompts, seeds, model, tools, judge and direct network. Only max_tokens differs (512 vs 2048).",
+  "network_failure_stop": "Stop process after two consecutive connection failures; no automatic retries."
+}

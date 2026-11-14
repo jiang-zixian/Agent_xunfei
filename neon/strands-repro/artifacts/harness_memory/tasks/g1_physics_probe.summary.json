@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "backend": "mujoco",
+    "robot": "unitree_g1",
+    "saved_at": "2026-10-20T16:52:17+0800",
+    "strands_robots_version": "0.5.4.dev74+ga3323879"
+  },
+  "scope": "actual observed tool calls only; this is no walking controller",
+  "strategy": "query current state then step and verify",
+  "task": "inspect G1, advance MuJoCo, verify state"
+}

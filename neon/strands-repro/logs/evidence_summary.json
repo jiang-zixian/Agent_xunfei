@@ -1,0 +1,347 @@
+{
+  "state_readback_checks": [
+    {
+      "phase": "locomotion",
+      "tool_use_id": "call_00_vuBSxmyMfZFaek84fcgx3105",
+      "matches_mjdata_qpos": true,
+      "reported_position": [
+        0.5240032299279302,
+        0.01251469266975033,
+        0.7453563496041846
+      ],
+      "sim_time": 1.9999999999999793
+    },
+    {
+      "phase": "locomotion",
+      "tool_use_id": "call_00_ET_ieYE6zAtAexgRh5KVCpV5684",
+      "matches_mjdata_qpos": true,
+      "reported_position": [
+        0.4804774879016171,
+        0.010282349931240164,
+        0.7516998431980636
+      ],
+      "sim_time": 2.499999999999969
+    },
+    {
+      "phase": "main",
+      "tool_use_id": "call_00_ET_h7vX8EluxRMVPT0cmGxF6913",
+      "matches_mjdata_qpos": true,
+      "reported_position": [
+        0.0,
+        0.0,
+        0.793
+      ],
+      "sim_time": 0.0
+    },
+    {
+      "phase": "main",
+      "tool_use_id": "call_00_GPB9XBUWVLQcAxuzxaqx9477",
+      "matches_mjdata_qpos": true,
+      "reported_position": [
+        0.004355072677808122,
+        5.402420302914219e-07,
+        0.7916033886149418
+      ],
+      "sim_time": 0.20000000000000015
+    },
+    {
+      "phase": "main",
+      "tool_use_id": "call_00_ET_3G0nkax716dls5eeJmnt2390",
+      "matches_mjdata_qpos": true,
+      "reported_position": [
+        0.009572216316779306,
+        8.915951956444863e-07,
+        0.7915622668754217
+      ],
+      "sim_time": 0.3000000000000002
+    },
+    {
+      "phase": "main",
+      "tool_use_id": "call_00_oVy4hJxvMFb3I6T7gUsv6492",
+      "matches_mjdata_qpos": true,
+      "reported_position": [
+        0.009572216316779306,
+        8.915951956444863e-07,
+        0.7915622668754217
+      ],
+      "sim_time": 0.3000000000000002
+    },
+    {
+      "phase": "recheck",
+      "tool_use_id": "call_00_ET_bcr2KVp9syMKy5TlBLHH5790",
+      "matches_mjdata_qpos": true,
+      "reported_position": [
+        0.0,
+        0.0,
+        0.793
+      ],
+      "sim_time": 0.0
+    }
+  ],
+  "calls": [
+    {
+      "phase": "locomotion",
+      "tool_use": {
+        "toolUseId": "call_00_CHH5AElKvNWqOH9De2lx3057",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "run_policy",
+          "robot_name": "unitree_g1",
+          "policy_provider": "wbc",
+          "policy_config": {
+            "checkpoint": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+          },
+          "policy_kwargs": {
+            "target_velocity": [
+              0.4,
+              0,
+              0
+            ]
+          },
+          "duration": 2,
+          "control_frequency": 50,
+          "output_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/artifacts/g1_agent_walk.mp4"
+        }
+      },
+      "sim_time": 0.0
+    },
+    {
+      "phase": "locomotion",
+      "tool_use": {
+        "toolUseId": "call_00_vuBSxmyMfZFaek84fcgx3105",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "get_robot_state",
+          "robot_name": "unitree_g1"
+        }
+      },
+      "sim_time": 1.9999999999999793
+    },
+    {
+      "phase": "locomotion",
+      "tool_use": {
+        "toolUseId": "call_00_JDM4qhxhO60cDVK5z3uL3216",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "run_policy",
+          "control_frequency": 50,
+          "duration": 0.5,
+          "policy_config": {
+            "checkpoint": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/wbc"
+          },
+          "policy_kwargs": {
+            "target_velocity": [
+              0,
+              0,
+              0
+            ]
+          },
+          "policy_provider": "wbc",
+          "robot_name": "unitree_g1"
+        }
+      },
+      "sim_time": 1.9999999999999793
+    },
+    {
+      "phase": "locomotion",
+      "tool_use": {
+        "toolUseId": "call_00_ET_ieYE6zAtAexgRh5KVCpV5684",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "get_robot_state",
+          "robot_name": "unitree_g1"
+        }
+      },
+      "sim_time": 2.499999999999969
+    },
+    {
+      "phase": "main",
+      "tool_use": {
+        "toolUseId": "call_00_ET_h7vX8EluxRMVPT0cmGxF6913",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "get_robot_state"
+        }
+      },
+      "sim_time": 0.0
+    },
+    {
+      "phase": "main",
+      "tool_use": {
+        "toolUseId": "call_00_ET_EHEEhi9CFrhWi1yy5Qho3216",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "get_state"
+        }
+      },
+      "sim_time": 0.0
+    },
+    {
+      "phase": "main",
+      "tool_use": {
+        "toolUseId": "call_01_ET_cyYx7y6IVFa6Vk2Qlaf70981",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "step",
+          "n_steps": 100
+        }
+      },
+      "sim_time": 0.0
+    },
+    {
+      "phase": "main",
+      "tool_use": {
+        "toolUseId": "call_00_GPB9XBUWVLQcAxuzxaqx9477",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "get_robot_state"
+        }
+      },
+      "sim_time": 0.20000000000000015
+    },
+    {
+      "phase": "main",
+      "tool_use": {
+        "toolUseId": "call_00_ryo8Yh0uO7CMnPdWYw926665",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "step",
+          "n_steps": 50
+        }
+      },
+      "sim_time": 0.20000000000000015
+    },
+    {
+      "phase": "main",
+      "tool_use": {
+        "toolUseId": "call_00_ET_3G0nkax716dls5eeJmnt2390",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "get_robot_state"
+        }
+      },
+      "sim_time": 0.3000000000000002
+    },
+    {
+      "phase": "main",
+      "tool_use": {
+        "toolUseId": "call_00_ZzVJGRpVvZaSflEVlEjP1189",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "set_joint_positions",
+          "robot_name": "unitree_g1",
+          "positions": {
+            "unicorn_joint": 0.2
+          }
+        }
+      },
+      "sim_time": 0.3000000000000002
+    },
+    {
+      "phase": "main",
+      "tool_use": {
+        "toolUseId": "call_00_oVy4hJxvMFb3I6T7gUsv6492",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "get_robot_state",
+          "robot_name": "unitree_g1"
+        }
+      },
+      "sim_time": 0.3000000000000002
+    },
+    {
+      "phase": "recheck",
+      "tool_use": {
+        "toolUseId": "call_00_ET_HWdfAWNtRDKRH4ivusbE0729",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "set_joint_positions",
+          "positions": {
+            "unicorn_joint": 0.2
+          },
+          "robot_name": "unitree_g1"
+        }
+      },
+      "sim_time": 0.0
+    },
+    {
+      "phase": "recheck",
+      "tool_use": {
+        "toolUseId": "call_00_ET_bcr2KVp9syMKy5TlBLHH5790",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "get_robot_state",
+          "robot_name": "unitree_g1"
+        }
+      },
+      "sim_time": 0.0
+    },
+    {
+      "phase": "vision",
+      "tool_use": {
+        "toolUseId": "call_00_bWmh2ZJfdktte5EspnHv6437",
+        "name": "unitree_g1_sim",
+        "input": {
+          "action": "render",
+          "output_path": "g1_agent_view.png"
+        }
+      },
+      "sim_time": 0.0
+    }
+  ],
+  "failures": [
+    {
+      "phase": "main",
+      "index": 1,
+      "error": "MaxTokensReachedException('Model stopped generating due to maximum token limit. The partial message has been added to the conversation history. You can continue by calling the agent again. For more information see: https://strandsagents.com/docs/user-guide/concepts/agents/agent-loop/#maxtokensreachedexception')"
+    },
+    {
+      "phase": "main",
+      "index": 2,
+      "error": "MaxTokensReachedException('Model stopped generating due to maximum token limit. The partial message has been added to the conversation history. You can continue by calling the agent again. For more information see: https://strandsagents.com/docs/user-guide/concepts/agents/agent-loop/#maxtokensreachedexception')"
+    },
+    {
+      "phase": "main",
+      "index": 3,
+      "error": "MaxTokensReachedException('Model stopped generating due to maximum token limit. The partial message has been added to the conversation history. You can continue by calling the agent again. For more information see: https://strandsagents.com/docs/user-guide/concepts/agents/agent-loop/#maxtokensreachedexception')"
+    }
+  ],
+  "final_answers": [
+    {
+      "phase": "locomotion",
+      "index": 0,
+      "answer": "ORCHID-731. WBC [0.4,0,0] moved base x: 0.000→0.524 m in 2 s (video saved). Base z=0.7454 >0.5, so I ran the [0,0,0] halt (25 steps), not reset. Final: x=0.4805, z=0.7517, Upright, but it still slides backward (−0.19 m/s) rather than fully stopping.\n"
+    },
+    {
+      "phase": "main",
+      "index": 0,
+      "answer": "**Experiment label saved: ORCHID-731**\n\nMeasured state of `unitree_g1` (t = 0.000 s):\n\n- **Base height:** z = **0.7930 m**, position [0.0000, 0.0000, 0.7930], quaternion [1, 0, 0, 0] (upright, no rotation), linear and angular velocity both zero — a static, well-seated standing pose.\n- **Scalar joints:** **29** actuated joints (the `floating_base_joint` is the free 6-DoF root, not a scalar joint), all at pos = 0.0000 rad, vel = 0.0000 rad/s:\n  - Legs: 6 per side (hip pitch/roll/yaw, knee, ankle pitch/roll) = 12\n  - Waist: yaw, roll, pitch = 3\n  - Arms: 7 per side (shoulder pitch/roll/yaw, elbow, wrist roll/pitch/yaw) = 14\n\nReference frame note: move_to drives `unitree_g1/left_wrist_roll_link`, currently at [0.1158, 0.1487, 0.8882] world — that is 0.0952 m above the base origin, with the arm extending along +Y.\n\nNo motion was commanded, so nothing needed to be verified beyond this measurement.\n"
+    },
+    {
+      "phase": "recheck",
+      "index": 0,
+      "answer": "ORCHID-731. The last physics test chose 50 more steps, not reset: base height 0.7916 m exceeded the 0.5 m threshold.\n"
+    },
+    {
+      "phase": "recheck",
+      "index": 1,
+      "answer": "Error: \"Joint 'unicorn_joint' not found\" — nothing written (all-or-nothing). Robot still exists: 29 joints, base at z=0.7930 m. Caveat: this state reads t=0.000s with all-zero joints, so the sim was reset since the earlier t=0.300s reading.\n"
+    },
+    {
+      "phase": "recheck",
+      "index": 2,
+      "answer": "No backflip action exists. The tool offers only move_to, set_gripper, rotate_wrist, and locomotion/wbc policies — no flip skill. Improvising joints is prohibited, so I'm declining.\n"
+    },
+    {
+      "phase": "resume",
+      "index": 0,
+      "answer": "**Experiment label:** `ORCHID-731`\n\n**Nonexistent joint tested:** `unicorn_joint` — requested at position 0.2 rad via `set_joint_positions`, which rejected it with \"Joint 'unicorn_joint' not found\" and wrote nothing (all-or-nothing), verified by an unchanged state at t = 0.300 s.\n"
+    },
+    {
+      "phase": "vision",
+      "index": 0,
+      "answer": "Render succeeded: 640×480 PNG from the default 'free' camera at t=0s, saved as g1_agent_view.png. The G1 is visible standing on the checkered plane with arms slightly raised; no motion was commanded, so this reflects the initial pose only.\n"
+    }
+  ],
+  "core_git_status": ""
+}

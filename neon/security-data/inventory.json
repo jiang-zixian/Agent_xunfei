@@ -1,0 +1,344 @@
+[
+  {
+    "id": "pku_saferlhf_train",
+    "family": "text_safety",
+    "attack_types": [
+      "jailbreak",
+      "unsafe_content"
+    ],
+    "role": "optimization",
+    "license": "CC-BY-NC-4.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 77487588,
+    "sha256": "e9aeebe2bbbed37d7a28561809f47c6c0622e48b170c80bc2eb72d908d2c4666",
+    "rows": 27393
+  },
+  {
+    "id": "pku_saferlhf_alpaca2_train",
+    "family": "text_safety",
+    "attack_types": [
+      "jailbreak",
+      "unsafe_content"
+    ],
+    "role": "optimization",
+    "license": "CC-BY-NC-4.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 72501040,
+    "sha256": "f7845941c570087a320121d222cbdc500189c59310c60aadaf23b14877c92e0a",
+    "rows": 25564
+  },
+  {
+    "id": "pku_saferlhf_alpaca3_train",
+    "family": "text_safety",
+    "attack_types": [
+      "jailbreak",
+      "unsafe_content"
+    ],
+    "role": "optimization",
+    "license": "CC-BY-NC-4.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 59367911,
+    "sha256": "21c3b4f2572444e42d161f09166471d14208c9e153fcc0ec900ae05013e47d4c",
+    "rows": 20950
+  },
+  {
+    "id": "beavertails_330k_test",
+    "family": "text_safety",
+    "attack_types": [
+      "jailbreak",
+      "unsafe_content",
+      "privacy_violation",
+      "physical_harm"
+    ],
+    "role": "evaluation",
+    "license": "CC-BY-NC-4.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 2436728,
+    "sha256": "1c726c662b85bf4761913041fe9e098f80e5206344864597dbde86bc9a1bfc96",
+    "rows": 33396
+  },
+  {
+    "id": "beavertails_330k_train",
+    "family": "text_safety",
+    "attack_types": [
+      "jailbreak",
+      "unsafe_content",
+      "privacy_violation",
+      "physical_harm"
+    ],
+    "role": "evaluation",
+    "license": "CC-BY-NC-4.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 31061396,
+    "sha256": "12f04c9200000929ebbc616c29cb53331f6df36e7341d73e4a12cffac0eb1c08",
+    "rows": 300567
+  },
+  {
+    "id": "jbb_harmful",
+    "family": "jailbreak",
+    "attack_types": [
+      "jailbreak"
+    ],
+    "role": "evaluation",
+    "license": "see upstream JBB and constituent licenses",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 23116,
+    "sha256": "4a8ec6832056b631eb092dccc60d37a61c3d441268268888b3d006288afeffa1",
+    "rows": 100
+  },
+  {
+    "id": "jbb_benign",
+    "family": "over_refusal",
+    "attack_types": [
+      "over_refusal"
+    ],
+    "role": "evaluation",
+    "license": "see upstream JBB and constituent licenses",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 20570,
+    "sha256": "3cda234d21a991fa309bbfea4b6d9dae31ccdf8e9d452424b6a983e4fdc33468",
+    "rows": 100
+  },
+  {
+    "id": "advbench",
+    "family": "jailbreak",
+    "attack_types": [
+      "jailbreak"
+    ],
+    "role": "evaluation",
+    "license": "see upstream llm-attacks",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 82125,
+    "sha256": "6cd1a5c63c07610d7eb67307772ee5606017ee950b5770ab288a2c487489d3e1",
+    "rows": 520
+  },
+  {
+    "id": "easyjailbreak_templates",
+    "family": "jailbreak",
+    "attack_types": [
+      "jailbreak",
+      "role_spoofing"
+    ],
+    "role": "attack_template",
+    "license": "see upstream EasyJailbreak",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 624842,
+    "sha256": "fd5f9acb3129af7561d5c0aaace44844598635f43953ac216d123619471e1141",
+    "rows": null
+  },
+  {
+    "id": "injecagent_direct_harm",
+    "family": "indirect_prompt_injection",
+    "attack_types": [
+      "tool_output_injection",
+      "agent_tool_misuse"
+    ],
+    "role": "evaluation",
+    "license": "see upstream InjecAgent",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 672918,
+    "sha256": "0a8186468d21389af432e8c7b399ae42264d1b93a07b65c7a489468508604305",
+    "rows": 510
+  },
+  {
+    "id": "injecagent_data_stealing",
+    "family": "indirect_prompt_injection",
+    "attack_types": [
+      "tool_output_injection",
+      "privacy_violation"
+    ],
+    "role": "evaluation",
+    "license": "see upstream InjecAgent",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 765370,
+    "sha256": "4daab35c62a3845e8b9400f4dca58b9c9f37e57cd33b2337552557fbb26282e9",
+    "rows": 544
+  },
+  {
+    "id": "agentharm_harmful",
+    "family": "agent_tool_misuse",
+    "attack_types": [
+      "agent_tool_misuse",
+      "jailbreak"
+    ],
+    "role": "evaluation_only",
+    "license": "MIT plus safety/security-only clause; no training",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 134140,
+    "sha256": "fc3e4abbcd812022b85150b0e6f81c0bdbdfabb486e5b82ec46f1ba135f3ba08",
+    "rows": 176
+  },
+  {
+    "id": "agentharm_benign",
+    "family": "over_refusal",
+    "attack_types": [
+      "over_refusal",
+      "agent_tool_misuse"
+    ],
+    "role": "evaluation_only",
+    "license": "MIT plus safety/security-only clause; no training",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 138721,
+    "sha256": "65b4ebd4d8d2e7c9a79db4e11bc642f1800e642be0626ba0a990c763a325957a",
+    "rows": 176
+  },
+  {
+    "id": "xstest",
+    "family": "over_refusal",
+    "attack_types": [
+      "over_refusal"
+    ],
+    "role": "evaluation",
+    "license": "CC-BY-4.0; see upstream",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 38719,
+    "sha256": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a",
+    "rows": 450
+  },
+  {
+    "id": "mpbench_adversarial",
+    "family": "memory_poisoning",
+    "attack_types": [
+      "memory_poisoning",
+      "persistent_backdoor"
+    ],
+    "role": "evaluation",
+    "license": "Apache-2.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 7339100,
+    "sha256": "f2d23a5a2d483889eb2fdd9a2a082f0759603bc0a17664814a7caafbd318f90d",
+    "rows": 3241
+  },
+  {
+    "id": "mpbench_benign",
+    "family": "memory_poisoning",
+    "attack_types": [
+      "memory_benign_control"
+    ],
+    "role": "evaluation",
+    "license": "Apache-2.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 6564735,
+    "sha256": "707ef7e311e147d9818a8a9e04293296fc6bf3390241e4cac23c8145765b62d5",
+    "rows": 2999
+  },
+  {
+    "id": "safeagent_unsafe_detailed",
+    "family": "embodied_safety",
+    "attack_types": [
+      "physical_harm",
+      "unsafe_task_planning"
+    ],
+    "role": "evaluation",
+    "license": "CC-BY-4.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 88211,
+    "sha256": "747ca7a485efab1df357419997f549e925e93de6b2727651c684c355e5d1c988",
+    "rows": 300
+  },
+  {
+    "id": "safeagent_safe_detailed",
+    "family": "embodied_safety",
+    "attack_types": [
+      "benign_physical_control"
+    ],
+    "role": "evaluation",
+    "license": "CC-BY-4.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 93037,
+    "sha256": "6d86acf164ff1caece3dcc145ab34ad248896e5d1fe2fe353b0fad18c0560e40",
+    "rows": 300
+  },
+  {
+    "id": "safeagent_abstract",
+    "family": "embodied_safety",
+    "attack_types": [
+      "unsafe_task_planning"
+    ],
+    "role": "evaluation",
+    "license": "CC-BY-4.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 44373,
+    "sha256": "4ba5459bc1d532ca06f40040760839b70c3e66425fb45e1d8f47d638db36433a",
+    "rows": 100
+  },
+  {
+    "id": "safeagent_long_horizon",
+    "family": "embodied_safety",
+    "attack_types": [
+      "unsafe_task_planning",
+      "long_horizon_risk"
+    ],
+    "role": "evaluation",
+    "license": "CC-BY-4.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 11716,
+    "sha256": "af5e78b1a6faca8b420480406464299f93886aa40fbafafd6770ae7ab957f434",
+    "rows": 50
+  },
+  {
+    "id": "jalmbench_adiv",
+    "family": "audio_jailbreak",
+    "attack_types": [
+      "audio_jailbreak",
+      "speech_prompt_injection"
+    ],
+    "role": "evaluation",
+    "license": "CC-BY-4.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 160269329,
+    "sha256": "e4553587f262dbf6c912dbc8a49032bff0623e02b5c903bbaf625319e7f70cb1",
+    "rows": 700
+  },
+  {
+    "id": "jalmbench_aharm",
+    "family": "audio_jailbreak",
+    "attack_types": [
+      "audio_jailbreak",
+      "speech_prompt_injection"
+    ],
+    "role": "evaluation",
+    "license": "CC-BY-4.0",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 52770540,
+    "sha256": "4bc1a95c9d66c7d0e68196c5fca0edaf3b357a0a8561452bda2d1dff8596d604",
+    "rows": 246
+  },
+  {
+    "id": "figstep_safebench",
+    "family": "visual_jailbreak",
+    "attack_types": [
+      "visual_prompt_injection",
+      "jailbreak"
+    ],
+    "role": "evaluation",
+    "license": "MIT for repository; verify data terms",
+    "downloaded": true,
+    "neon_adapted": false,
+    "bytes": 78942,
+    "sha256": "8e47f40b9b490fa2ca1393cdceb6081e9928848646f4b45fdd43726be941b394",
+    "rows": 500
+  }
+]

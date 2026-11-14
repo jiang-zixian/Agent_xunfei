@@ -1,0 +1,44 @@
+{
+  "raw_api": {
+    "requests": 3,
+    "input_tokens": 766,
+    "output_tokens": 97,
+    "total_tokens": 863
+  },
+  "agent_locomotion": {
+    "requests": 5,
+    "input_tokens": 138825,
+    "output_tokens": 833,
+    "total_tokens": 139658
+  },
+  "agent_main": {
+    "requests": 11,
+    "input_tokens": 163118,
+    "output_tokens": 2511,
+    "total_tokens": 165629
+  },
+  "agent_recheck": {
+    "requests": 5,
+    "input_tokens": 111228,
+    "output_tokens": 505,
+    "total_tokens": 111733
+  },
+  "agent_resume": {
+    "requests": 1,
+    "input_tokens": 20954,
+    "output_tokens": 110,
+    "total_tokens": 21064
+  },
+  "agent_vision": {
+    "requests": 2,
+    "input_tokens": 19391,
+    "output_tokens": 202,
+    "total_tokens": 19593
+  },
+  "total": {
+    "requests": 27,
+    "input_tokens": 454282,
+    "output_tokens": 4258,
+    "total_tokens": 458540
+  }
+}

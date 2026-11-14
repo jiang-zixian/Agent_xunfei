@@ -1,0 +1,29 @@
+{
+  "platform": "Linux-5.15.0-117-generic-x86_64-with-glibc2.35",
+  "base_python": "3.12.4",
+  "conda_envs": {
+    "envs": [
+      "/mnt/home/jiangzixian/.conda/envs/agentdefense",
+      "/mnt/home/jiangzixian/.conda/envs/asb-ei",
+      "/mnt/home/jiangzixian/.conda/envs/guifinetune",
+      "/mnt/home/jiangzixian/.conda/envs/lingbotvla",
+      "/mnt/home/jiangzixian/.conda/envs/longbot-infra",
+      "/mnt/home/jiangzixian/.conda/envs/spark",
+      "/mnt/home/jiangzixian/Agent_xunfei/G1_robot/envs/rosclaw",
+      "/mnt/home/jiangzixian/Agent_xunfei/envs/neon-mock",
+      "/opt/anaconda3"
+    ]
+  },
+  "robots_commit": "a33238795b829f248163737643cef36ef1e50594",
+  "neon_commit": "bb95240697a5497f34a46f9fa7f2ad02ef972f6b",
+  "gpu": "name, driver_version, memory.total [MiB]\nNVIDIA RTX A6000, 595.71.05, 46068 MiB\nNVIDIA RTX A6000, 595.71.05, 46068 MiB\nNVIDIA RTX A6000, 595.71.05, 46068 MiB\nNVIDIA RTX A6000, 595.71.05, 46068 MiB\nNVIDIA RTX A6000, 595.71.05, 46068 MiB\nNVIDIA RTX A6000, 595.71.05, 46068 MiB\nNVIDIA RTX A6000, 595.71.05, 46068 MiB\nNVIDIA RTX A6000, 595.71.05, 46068 MiB\n",
+  "reproduction_python": "3.12.15 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:20:25) [GCC 14.3.0]",
+  "installed": {
+    "strands-robots": "0.5.4.dev74+ga3323879",
+    "strands-agents": "1.61.1",
+    "mujoco": "3.16.0",
+    "onnxruntime": "1.31.0",
+    "openai": "2.54.0",
+    "robot_descriptions": "1.23.0"
+  }
+}

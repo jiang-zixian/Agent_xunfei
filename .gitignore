@@ -1,0 +1,7 @@
+**/.venv/
+**/uv-cache/
+**/__pycache__/
+**/config/local_config.json
+.env
+.env.*
+*.py[cod]

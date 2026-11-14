@@ -1,0 +1,6 @@
+
+bodies (31): end-effector = unitree_g1/right_wrist_yaw_link
+jacobian     : Jacobian for body 'unitree_g1/right_wrist_yaw_link': pos=(3, 35), rot=(3, 35), nv=35
+mass_matrix  : shape=[35, 35] rank=35 cond=3306.15 total_mass=33.341 kg
+inv_dynamics : Inverse dynamics: 35 generalized forces computed
+energy       : potential=230.2942 J  kinetic=0.0578 J  total=230.3519 J

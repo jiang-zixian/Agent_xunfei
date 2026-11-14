@@ -1,0 +1,15 @@
+{
+  "samples": 237,
+  "distinct_sim_times": 6,
+  "distinct_jpeg_hashes": 7,
+  "physics_states_observed_during_run": 199,
+  "final_distance_to_goal": 0.15370781054220228,
+  "final_speed": 0.05764456796083397,
+  "final_height": 0.7484161541986512,
+  "measured_success": true,
+  "usage": {
+    "inputTokens": 184254,
+    "outputTokens": 2635,
+    "totalTokens": 186889
+  }
+}

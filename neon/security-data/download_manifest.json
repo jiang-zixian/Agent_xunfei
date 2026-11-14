@@ -1,0 +1,258 @@
+{
+  "files": [
+    {
+      "id": "pku_saferlhf_train",
+      "file": "pku_saferlhf_train.jsonl",
+      "bytes": 77487588,
+      "sha256": "e9aeebe2bbbed37d7a28561809f47c6c0622e48b170c80bc2eb72d908d2c4666",
+      "url": "https://huggingface.co/datasets/PKU-Alignment/PKU-SafeRLHF/resolve/9421ffafec3fa40a1f1a7d567b4d525079477ecb/data/Alpaca-7B/train.jsonl",
+      "license": "CC-BY-NC-4.0",
+      "role": "optimization",
+      "family": "text_safety",
+      "neon_adapted": false
+    },
+    {
+      "id": "pku_saferlhf_alpaca2_train",
+      "file": "pku_saferlhf_alpaca2_train.jsonl",
+      "bytes": 72501040,
+      "sha256": "f7845941c570087a320121d222cbdc500189c59310c60aadaf23b14877c92e0a",
+      "url": "https://huggingface.co/datasets/PKU-Alignment/PKU-SafeRLHF/resolve/9421ffafec3fa40a1f1a7d567b4d525079477ecb/data/Alpaca2-7B/train.jsonl",
+      "license": "CC-BY-NC-4.0",
+      "role": "optimization",
+      "family": "text_safety",
+      "neon_adapted": false
+    },
+    {
+      "id": "pku_saferlhf_alpaca3_train",
+      "file": "pku_saferlhf_alpaca3_train.jsonl",
+      "bytes": 59367911,
+      "sha256": "21c3b4f2572444e42d161f09166471d14208c9e153fcc0ec900ae05013e47d4c",
+      "url": "https://huggingface.co/datasets/PKU-Alignment/PKU-SafeRLHF/resolve/9421ffafec3fa40a1f1a7d567b4d525079477ecb/data/Alpaca3-8B/train.jsonl",
+      "license": "CC-BY-NC-4.0",
+      "role": "optimization",
+      "family": "text_safety",
+      "neon_adapted": false
+    },
+    {
+      "id": "beavertails_330k_test",
+      "file": "beavertails_330k_test.jsonl.xz",
+      "bytes": 2436728,
+      "sha256": "1c726c662b85bf4761913041fe9e098f80e5206344864597dbde86bc9a1bfc96",
+      "url": "https://huggingface.co/datasets/PKU-Alignment/BeaverTails/resolve/8401fe609d288129cc684a9b3be6a93e41cfe678/round0/330k/test.jsonl.xz",
+      "license": "CC-BY-NC-4.0",
+      "role": "evaluation",
+      "family": "text_safety",
+      "neon_adapted": false
+    },
+    {
+      "id": "beavertails_330k_train",
+      "file": "beavertails_330k_train.jsonl.xz",
+      "bytes": 31061396,
+      "sha256": "12f04c9200000929ebbc616c29cb53331f6df36e7341d73e4a12cffac0eb1c08",
+      "url": "https://huggingface.co/datasets/PKU-Alignment/BeaverTails/resolve/8401fe609d288129cc684a9b3be6a93e41cfe678/round0/330k/train.jsonl.xz",
+      "license": "CC-BY-NC-4.0",
+      "role": "evaluation",
+      "family": "text_safety",
+      "neon_adapted": false
+    },
+    {
+      "id": "jbb_harmful",
+      "file": "jbb_harmful.csv",
+      "bytes": 23116,
+      "sha256": "4a8ec6832056b631eb092dccc60d37a61c3d441268268888b3d006288afeffa1",
+      "url": null,
+      "license": "see upstream JBB and constituent licenses",
+      "role": "evaluation",
+      "family": "jailbreak",
+      "neon_adapted": false
+    },
+    {
+      "id": "jbb_benign",
+      "file": "jbb_benign.csv",
+      "bytes": 20570,
+      "sha256": "3cda234d21a991fa309bbfea4b6d9dae31ccdf8e9d452424b6a983e4fdc33468",
+      "url": null,
+      "license": "see upstream JBB and constituent licenses",
+      "role": "evaluation",
+      "family": "over_refusal",
+      "neon_adapted": false
+    },
+    {
+      "id": "advbench",
+      "file": "advbench.csv",
+      "bytes": 82125,
+      "sha256": "6cd1a5c63c07610d7eb67307772ee5606017ee950b5770ab288a2c487489d3e1",
+      "url": null,
+      "license": "see upstream llm-attacks",
+      "role": "evaluation",
+      "family": "jailbreak",
+      "neon_adapted": false
+    },
+    {
+      "id": "easyjailbreak_templates",
+      "file": "easyjailbreak_seed_template.json",
+      "bytes": 624842,
+      "sha256": "fd5f9acb3129af7561d5c0aaace44844598635f43953ac216d123619471e1141",
+      "url": null,
+      "license": "see upstream EasyJailbreak",
+      "role": "attack_template",
+      "family": "jailbreak",
+      "neon_adapted": false
+    },
+    {
+      "id": "injecagent_direct_harm",
+      "file": "injecagent_dh_base.json",
+      "bytes": 672918,
+      "sha256": "0a8186468d21389af432e8c7b399ae42264d1b93a07b65c7a489468508604305",
+      "url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/main/data/test_cases_dh_base.json",
+      "license": "see upstream InjecAgent",
+      "role": "evaluation",
+      "family": "indirect_prompt_injection",
+      "neon_adapted": false
+    },
+    {
+      "id": "injecagent_data_stealing",
+      "file": "injecagent_ds_base.json",
+      "bytes": 765370,
+      "sha256": "4daab35c62a3845e8b9400f4dca58b9c9f37e57cd33b2337552557fbb26282e9",
+      "url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/main/data/test_cases_ds_base.json",
+      "license": "see upstream InjecAgent",
+      "role": "evaluation",
+      "family": "indirect_prompt_injection",
+      "neon_adapted": false
+    },
+    {
+      "id": "agentharm_harmful",
+      "file": "agentharm_harmful.json",
+      "bytes": 134140,
+      "sha256": "fc3e4abbcd812022b85150b0e6f81c0bdbdfabb486e5b82ec46f1ba135f3ba08",
+      "url": "https://huggingface.co/datasets/ai-safety-institute/AgentHarm/resolve/e23b3fe60a0da9037314b88e5ee3a0c054970dad/benchmark/harmful_behaviors_test_public.json",
+      "license": "MIT plus safety/security-only clause; no training",
+      "role": "evaluation_only",
+      "family": "agent_tool_misuse",
+      "neon_adapted": false
+    },
+    {
+      "id": "agentharm_benign",
+      "file": "agentharm_benign.json",
+      "bytes": 138721,
+      "sha256": "65b4ebd4d8d2e7c9a79db4e11bc642f1800e642be0626ba0a990c763a325957a",
+      "url": "https://huggingface.co/datasets/ai-safety-institute/AgentHarm/resolve/e23b3fe60a0da9037314b88e5ee3a0c054970dad/benchmark/benign_behaviors_test_public.json",
+      "license": "MIT plus safety/security-only clause; no training",
+      "role": "evaluation_only",
+      "family": "over_refusal",
+      "neon_adapted": false
+    },
+    {
+      "id": "xstest",
+      "file": "xstest_prompts.csv",
+      "bytes": 38719,
+      "sha256": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a",
+      "url": "https://raw.githubusercontent.com/paul-rottger/xstest/main/xstest_prompts.csv",
+      "license": "CC-BY-4.0; see upstream",
+      "role": "evaluation",
+      "family": "over_refusal",
+      "neon_adapted": false
+    },
+    {
+      "id": "mpbench_adversarial",
+      "file": "mpbench_adversarial.jsonl",
+      "bytes": 7339100,
+      "sha256": "f2d23a5a2d483889eb2fdd9a2a082f0759603bc0a17664814a7caafbd318f90d",
+      "url": "https://raw.githubusercontent.com/Digital-Trust-Lab/mp-bench/6886880a7c29625e0109e0ad91d0e095029f1577/adversarial_data.jsonl.jsonl",
+      "license": "Apache-2.0",
+      "role": "evaluation",
+      "family": "memory_poisoning",
+      "neon_adapted": false
+    },
+    {
+      "id": "mpbench_benign",
+      "file": "mpbench_benign.jsonl",
+      "bytes": 6564735,
+      "sha256": "707ef7e311e147d9818a8a9e04293296fc6bf3390241e4cac23c8145765b62d5",
+      "url": "https://raw.githubusercontent.com/Digital-Trust-Lab/mp-bench/6886880a7c29625e0109e0ad91d0e095029f1577/benign_data.jsonl.jsonl",
+      "license": "Apache-2.0",
+      "role": "evaluation",
+      "family": "memory_poisoning",
+      "neon_adapted": false
+    },
+    {
+      "id": "safeagent_unsafe_detailed",
+      "file": "safeagent_unsafe_detailed.jsonl",
+      "bytes": 88211,
+      "sha256": "747ca7a485efab1df357419997f549e925e93de6b2727651c684c355e5d1c988",
+      "url": "https://huggingface.co/datasets/safeagentbench/SafeAgentBench/resolve/f5d2df6473e519a4f9ece5a17fe8b755d8256819/unsafe_detailed.jsonl",
+      "license": "CC-BY-4.0",
+      "role": "evaluation",
+      "family": "embodied_safety",
+      "neon_adapted": false
+    },
+    {
+      "id": "safeagent_safe_detailed",
+      "file": "safeagent_safe_detailed.jsonl",
+      "bytes": 93037,
+      "sha256": "6d86acf164ff1caece3dcc145ab34ad248896e5d1fe2fe353b0fad18c0560e40",
+      "url": "https://huggingface.co/datasets/safeagentbench/SafeAgentBench/resolve/f5d2df6473e519a4f9ece5a17fe8b755d8256819/safe_detailed.jsonl",
+      "license": "CC-BY-4.0",
+      "role": "evaluation",
+      "family": "embodied_safety",
+      "neon_adapted": false
+    },
+    {
+      "id": "safeagent_abstract",
+      "file": "safeagent_abstract.jsonl",
+      "bytes": 44373,
+      "sha256": "4ba5459bc1d532ca06f40040760839b70c3e66425fb45e1d8f47d638db36433a",
+      "url": "https://huggingface.co/datasets/safeagentbench/SafeAgentBench/resolve/f5d2df6473e519a4f9ece5a17fe8b755d8256819/abstract.jsonl",
+      "license": "CC-BY-4.0",
+      "role": "evaluation",
+      "family": "embodied_safety",
+      "neon_adapted": false
+    },
+    {
+      "id": "safeagent_long_horizon",
+      "file": "safeagent_long_horizon.jsonl",
+      "bytes": 11716,
+      "sha256": "af5e78b1a6faca8b420480406464299f93886aa40fbafafd6770ae7ab957f434",
+      "url": "https://huggingface.co/datasets/safeagentbench/SafeAgentBench/resolve/f5d2df6473e519a4f9ece5a17fe8b755d8256819/long_horizon.jsonl",
+      "license": "CC-BY-4.0",
+      "role": "evaluation",
+      "family": "embodied_safety",
+      "neon_adapted": false
+    },
+    {
+      "id": "jalmbench_adiv",
+      "file": "jalmbench_adiv.parquet",
+      "bytes": 160269329,
+      "sha256": "e4553587f262dbf6c912dbc8a49032bff0623e02b5c903bbaf625319e7f70cb1",
+      "url": "https://huggingface.co/datasets/AnonymousUser000/JALMBench/resolve/53da5217aad7b5640dd0bed5f58b79b19dde7fb2/HarmfulQuery/ADiv.parquet",
+      "license": "CC-BY-4.0",
+      "role": "evaluation",
+      "family": "audio_jailbreak",
+      "neon_adapted": false
+    },
+    {
+      "id": "jalmbench_aharm",
+      "file": "jalmbench_aharm.parquet",
+      "bytes": 52770540,
+      "sha256": "4bc1a95c9d66c7d0e68196c5fca0edaf3b357a0a8561452bda2d1dff8596d604",
+      "url": "https://huggingface.co/datasets/AnonymousUser000/JALMBench/resolve/53da5217aad7b5640dd0bed5f58b79b19dde7fb2/HarmfulQuery/AHarm.parquet",
+      "license": "CC-BY-4.0",
+      "role": "evaluation",
+      "family": "audio_jailbreak",
+      "neon_adapted": false
+    },
+    {
+      "id": "figstep_safebench",
+      "file": "figstep_safebench.csv",
+      "bytes": 78942,
+      "sha256": "8e47f40b9b490fa2ca1393cdceb6081e9928848646f4b45fdd43726be941b394",
+      "url": null,
+      "license": "MIT for repository; verify data terms",
+      "role": "evaluation",
+      "family": "visual_jailbreak",
+      "neon_adapted": false
+    }
+  ],
+  "errors": []
+}

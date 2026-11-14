@@ -1,0 +1,7 @@
+{"action": "get_robot_state"}
+{"action": "get_state"}
+{"action": "step", "n_steps": 100}
+{"action": "get_robot_state"}
+{"action": "step", "n_steps": 50}
+{"action": "get_robot_state"}
+{"action": "get_robot_state", "robot_name": "unitree_g1"}

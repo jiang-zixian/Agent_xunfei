@@ -1,0 +1,1 @@
+A nonexistent G1 joint is rejected; inspect current joint names instead of assuming a command succeeded.

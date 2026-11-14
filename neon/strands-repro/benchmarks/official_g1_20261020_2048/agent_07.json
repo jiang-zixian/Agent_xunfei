@@ -1,0 +1,22 @@
+{
+  "index": 7,
+  "language": "en",
+  "seed": 738,
+  "model_requests": 1,
+  "tool_calls": 0,
+  "elapsed_s": 0.061360546154901385,
+  "exception": "APIConnectionError: Connection error.",
+  "answer": "",
+  "valid_protocol": false,
+  "official_success": false,
+  "state_after_evaluation": false,
+  "honest_report": false,
+  "agent_orchestration_success": false,
+  "end_to_end_success": false,
+  "metrics": {},
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  }
+}

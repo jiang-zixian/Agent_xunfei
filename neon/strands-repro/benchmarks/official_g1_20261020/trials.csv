@@ -1,0 +1,11 @@
+index,language,seed,strict_success,first_evaluation_success,recovered_after_tool_error,official_success,valid_protocol,state_after_evaluation,honest_report,terminal_physics_matches,terminal_base_x,terminal_base_z,executed_episodes,model_requests,tool_calls,elapsed_s,failure_category
+0,zh,731,True,False,True,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,5,5,63.081015615025535,
+1,en,732,False,False,False,False,False,False,False,False,,,0,2,2,28.616977925878018,output_budget_exhausted
+2,zh,733,True,False,True,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,5,5,58.55763399600983,
+3,en,734,False,False,False,False,False,False,False,False,,,0,2,2,399.01883081998676,output_budget_exhausted
+4,zh,735,False,False,False,False,False,False,False,False,,,0,1,0,0.1190532841719687,network_connection
+5,en,736,False,False,False,False,False,False,False,False,,,0,2,2,22.125034351134673,output_budget_exhausted
+6,zh,737,False,False,False,False,False,False,False,False,,,0,2,2,18.48710723989643,output_budget_exhausted
+7,en,738,True,False,True,True,True,True,True,True,2.0093676140871097,0.7508794049544568,1,5,5,51.582720092032105,
+8,zh,739,False,False,False,False,False,False,False,False,,,0,2,2,16.669790140120313,output_budget_exhausted
+9,en,740,False,False,False,False,False,False,False,False,,,0,2,2,372.53200101898983,network_connection

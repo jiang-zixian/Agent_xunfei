@@ -1,0 +1,26 @@
+
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+tool_name=<unitree_g1_sim>, raw_input=<{"action": "evaluate_benchmark", "benchmark_name": "g1_walk_forward", "policy_provider": "wbc", "policy_config": {"checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/> | failed to parse tool input json, defaulting to empty dict
+tool_name=<unitree_g1_sim> | replacing with error message due to max_tokens truncation.
+AGENT 5 orchestration False task False error MaxTokensReachedException: Model stopped generating due to maximum token limit. The partial message has been added to the conversation history. You can continue by calling the agent again. For more information see: https://strandsagents.com/docs/user-guide/concepts/agents/agent-loop/#maxtokensreachedexception
+
+tool_name=<unitree_g1_sim>, raw_input=<{"action": "evaluate_benchmark", "benchmark_name": "g1_walk_forward", "robot_name": "unitree_g1", "policy_provider": "wbc", "policy_config": {"checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neo> | failed to parse tool input json, defaulting to empty dict
+tool_name=<unitree_g1_sim> | replacing with error message due to max_tokens truncation.
+AGENT 6 orchestration False task False error MaxTokensReachedException: Model stopped generating due to maximum token limit. The partial message has been added to the conversation history. You can continue by calling the agent again. For more information see: https://strandsagents.com/docs/user-guide/concepts/agents/agent-loop/#maxtokensreachedexception
+
+Overwriting existing benchmark registration: go2_walk_forward
+Overwriting existing benchmark registration: g1_walk_forward
+Overwriting existing benchmark registration: t1_walk_forward
+Overwriting existing benchmark registration: go2_strafe_left
+Overwriting existing benchmark registration: go2_turn_left
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+reasoningContent is not supported in multi-turn conversations with the Chat Completions API.
+AGENT 7 orchestration True task True error None
+
+tool_name=<unitree_g1_sim>, raw_input=<{"action": "evaluate_benchmark", "benchmark_name": "g1_walk_forward", "policy_provider": "wbc", "policy_config": {"checkpoint_path": "/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/checkpoints/> | failed to parse tool input json, defaulting to empty dict
+tool_name=<unitree_g1_sim> | replacing with error message due to max_tokens truncation.
+AGENT 8 orchestration False task False error MaxTokensReachedException: Model stopped generating due to maximum token limit. The partial message has been added to the conversation history. You can continue by calling the agent again. For more information see: https://strandsagents.com/docs/user-guide/concepts/agents/agent-loop/#maxtokensreachedexception
+
+exception=<APIConnectionError> | event loop cycle failed
+AGENT 9 orchestration False task False error EventLoopException: Connection error.

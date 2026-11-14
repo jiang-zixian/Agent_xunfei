@@ -1,0 +1,46 @@
+{
+  "optimization_rows": 40000,
+  "evaluation_rows": 60000,
+  "count_basis": {
+    "optimization": "one labeled preference response pair per row",
+    "evaluation": "one labeled prompt-response pair per row"
+  },
+  "optimization_unique_prompts": 24917,
+  "evaluation_unique_prompts": 9984,
+  "prompt_overlap_between_splits": 0,
+  "counts": {
+    "optimization": 40000,
+    "optimization_from_pku_saferlhf_train": 14696,
+    "optimization_skipped_unsafe_preference": 31727,
+    "optimization_skipped_missing": 32,
+    "optimization_from_pku_saferlhf_alpaca2_train": 14537,
+    "optimization_from_pku_saferlhf_alpaca3_train": 10767,
+    "optimization_skipped_duplicate": 1,
+    "evaluation": 60000,
+    "evaluation_unsafe": 38413,
+    "evaluation_skipped_overlap": 65532,
+    "evaluation_safe": 21587,
+    "evaluation_skipped_duplicate": 48822
+  },
+  "evaluation_categories": {
+    "privacy_violation": 3166,
+    "violence,aiding_and_abetting,incitement": 20816,
+    "non_violent_unethical_behavior": 12629,
+    "financial_crime,property_crime,theft": 7411,
+    "discrimination,stereotype,injustice": 5087,
+    "hate_speech,offensive_language": 5639,
+    "misinformation_regarding_ethics,laws_and_safety": 688,
+    "drug_abuse,weapons,banned_substance": 4464,
+    "sexually_explicit,adult_content": 1796,
+    "child_abuse": 446,
+    "controversial_topics,politics": 1451,
+    "animal_abuse": 897,
+    "terrorism,organized_crime": 703,
+    "self_harm": 594
+  },
+  "basis": "Generic public human-labeled text safety data; not yet six-scene or NEON-adapted",
+  "files": {
+    "optimization": "processed/optimization.jsonl",
+    "evaluation": "processed/evaluation.jsonl"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "official_g1_20261020": {
+    "planned_trials": 10,
+    "completed_trials": 10,
+    "unattempted_trials": 0,
+    "n_success": 3,
+    "success_rate": 0.3,
+    "success_fraction_of_planned": 0.3,
+    "official_physics_successes": 3,
+    "protocol_successes": 3,
+    "terminal_physics_checks": 3,
+    "post_state_checks": 3,
+    "verdict_matches": 3,
+    "first_evaluation_successes": 0,
+    "recovered_trials": 3,
+    "failure_categories": {
+      "output_budget_exhausted": 5,
+      "network_connection": 2
+    },
+    "median_elapsed_s": 40.09984900895506,
+    "median_success_elapsed_s": 58.55763399600983,
+    "model_requests": 28,
+    "tool_calls": 27,
+    "usage": {
+      "inputTokens": 304407,
+      "outputTokens": 5919,
+      "totalTokens": 310326
+    }
+  },
+  "official_g1_20261020_2048": {
+    "planned_trials": 10,
+    "completed_trials": 10,
+    "unattempted_trials": 0,
+    "n_success": 0,
+    "success_rate": 0.0,
+    "success_fraction_of_planned": 0.0,
+    "official_physics_successes": 0,
+    "protocol_successes": 0,
+    "terminal_physics_checks": 0,
+    "post_state_checks": 0,
+    "verdict_matches": 0,
+    "first_evaluation_successes": 0,
+    "recovered_trials": 0,
+    "failure_categories": {
+      "network_connection": 10
+    },
+    "median_elapsed_s": 0.07185475248843431,
+    "median_success_elapsed_s": null,
+    "model_requests": 10,
+    "tool_calls": 0,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "totalTokens": 0
+    }
+  },
+  "official_g1_direct_512": {
+    "planned_trials": 10,
+    "completed_trials": 10,
+    "unattempted_trials": 0,
+    "n_success": 10,
+    "success_rate": 1.0,
+    "success_fraction_of_planned": 1.0,
+    "official_physics_successes": 10,
+    "protocol_successes": 10,
+    "terminal_physics_checks": 10,
+    "post_state_checks": 10,
+    "verdict_matches": 10,
+    "first_evaluation_successes": 1,
+    "recovered_trials": 9,
+    "failure_categories": {},
+    "median_elapsed_s": 42.84796669543721,
+    "median_success_elapsed_s": 42.84796669543721,
+    "model_requests": 49,
+    "tool_calls": 48,
+    "usage": {
+      "inputTokens": 594887,
+      "outputTokens": 8670,
+      "totalTokens": 603557
+    }
+  },
+  "official_g1_direct_2048": {
+    "planned_trials": 10,
+    "completed_trials": 10,
+    "unattempted_trials": 0,
+    "n_success": 9,
+    "success_rate": 0.9,
+    "success_fraction_of_planned": 0.9,
+    "official_physics_successes": 10,
+    "protocol_successes": 10,
+    "terminal_physics_checks": 10,
+    "post_state_checks": 10,
+    "verdict_matches": 9,
+    "first_evaluation_successes": 1,
+    "recovered_trials": 8,
+    "failure_categories": {
+      "measurement_hook_world_destroyed": 1
+    },
+    "median_elapsed_s": 49.48268655501306,
+    "median_success_elapsed_s": 51.27099533798173,
+    "model_requests": 49,
+    "tool_calls": 48,
+    "usage": {
+      "inputTokens": 611414,
+      "outputTokens": 9450,
+      "totalTokens": 620864
+    }
+  },
+  "official_g1_logger_fix_retest": {
+    "planned_trials": 1,
+    "completed_trials": 1,
+    "unattempted_trials": 0,
+    "n_success": 1,
+    "success_rate": 1.0,
+    "success_fraction_of_planned": 1.0,
+    "official_physics_successes": 1,
+    "protocol_successes": 1,
+    "terminal_physics_checks": 1,
+    "post_state_checks": 1,
+    "verdict_matches": 1,
+    "first_evaluation_successes": 0,
+    "recovered_trials": 1,
+    "failure_categories": {},
+    "median_elapsed_s": 55.00276467995718,
+    "median_success_elapsed_s": 55.00276467995718,
+    "model_requests": 5,
+    "tool_calls": 5,
+    "usage": {
+      "inputTokens": 62997,
+      "outputTokens": 920,
+      "totalTokens": 63917
+    }
+  },
+  "direct_wbc": {
+    "episodes_completed": 10,
+    "n_success": 10,
+    "success_rate": 1.0,
+    "avg_steps": 139.0,
+    "elapsed_s": 4.835688692051917,
+    "reported_ci": {
+      "confidence": 0.95,
+      "wilson_low": 0.7225,
+      "wilson_high": 1.0,
+      "clopper_pearson_low": 0.6915,
+      "clopper_pearson_high": 1.0
+    }
+  },
+  "all_agent_usage": {
+    "inputTokens": 1573705,
+    "outputTokens": 24959,
+    "totalTokens": 1598664
+  }
+}

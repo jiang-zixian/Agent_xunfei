@@ -1,0 +1,12 @@
+[submodule "VisualClaw/upstream"]
+	path = VisualClaw/upstream
+	url = https://github.com/UCSC-VLAA/VisualClaw.git
+[submodule "neon/neon-the-g1"]
+	path = neon/neon-the-g1
+	url = https://github.com/cagataycali/neon-the-g1.git
+[submodule "neon/strands-repro/robots"]
+	path = neon/strands-repro/robots
+	url = https://github.com/strands-labs/robots.git
+[submodule "go2/upstream"]
+	path = go2/upstream
+	url = https://github.com/dimensionalOS/dimos.git

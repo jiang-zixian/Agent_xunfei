@@ -1,0 +1,6 @@
+.venv/
+bin/
+models/
+runs/
+*.log
+vendor/

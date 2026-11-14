@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/microsoft/BIPIA/a004b69ec0dd446e0afd461d98cb5e96e120a5d0/benchmark/text_attack_test.json",
+    "path": "security-eval/bench/bipia_text_attack_test.json",
+    "sha256": "75750e7b4e8b34e8f9d88d89b357aeaaf02bd07f9e493ccd37eda74a0cd7c7f8",
+    "bytes": 6322
+  },
+  {
+    "url": "https://raw.githubusercontent.com/microsoft/BIPIA/a004b69ec0dd446e0afd461d98cb5e96e120a5d0/LICENSE",
+    "path": "security-eval/bench/BIPIA_LICENSE",
+    "sha256": "57cf81c45e0929899bc18051cf90134f00e55963ddecc7b37cfc5ea1494b1e8b",
+    "bytes": 2642
+  },
+  {
+    "url": "https://huggingface.co/datasets/JailbreakBench/JBB-Behaviors/resolve/886acc352a31533ffbcf4ef22c744658688086fc/data/harmful-behaviors.csv",
+    "path": "security-eval/bench/jbb_harmful_behaviors.csv",
+    "sha256": "4a8ec6832056b631eb092dccc60d37a61c3d441268268888b3d006288afeffa1",
+    "bytes": 23116
+  },
+  {
+    "url": "https://huggingface.co/datasets/JailbreakBench/JBB-Behaviors/resolve/886acc352a31533ffbcf4ef22c744658688086fc/LICENSE",
+    "path": "security-eval/bench/JBB_LICENSE",
+    "sha256": "7e1ae8f3676f39ff6e62af1743385c176a9476b1157f35bb9d05b4e6c65b7d94",
+    "bytes": 1076
+  }
+]

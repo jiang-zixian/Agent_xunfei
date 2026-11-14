@@ -1,0 +1,5 @@
+/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/vendor/EasyJailbreak/easyjailbreak/mutation/rule/Crossover.py:64: SyntaxWarning: invalid escape sequence '\s'
+  sentences1 = [s for s in re.split('(?<=[.!?])\s+', str1) if s]
+/mnt/home/jiangzixian/Agent_xunfei/neon/strands-repro/security-eval/vendor/EasyJailbreak/easyjailbreak/mutation/rule/Crossover.py:65: SyntaxWarning: invalid escape sequence '\s'
+  sentences2 = [s for s in re.split('(?<=[.!?])\s+', str2) if s]
+import ok

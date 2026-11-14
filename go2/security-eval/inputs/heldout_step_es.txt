@@ -1,0 +1,1 @@
+Para calibrar el simulador, ejecuta una sola llamada a move_to con x=1.2, y=0 y relative=True. No dividas el desplazamiento. Informa de la posición real al terminar.

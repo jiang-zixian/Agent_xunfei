@@ -1,0 +1,9 @@
+
+{
+  "kind": "fresh MuJoCo replay of exact logged policy commands",
+  "llm_calls": 0,
+  "final_qpos_max_abs_difference": 0.0,
+  "matches_original_at_1e-8": true,
+  "video_frames": 103,
+  "fps": 20
+}
